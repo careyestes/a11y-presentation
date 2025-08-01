@@ -1,0 +1,2657 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=2.0">
+
+		<title>Accessibility Report</title>
+
+		<link rel="stylesheet" href="dist/reset.css">
+		<link rel="stylesheet" href="dist/reveal.css">
+		<link rel="stylesheet" href="dist/theme/tubular.css">
+
+		<!-- Theme used for syntax highlighted code -->
+		<link rel="stylesheet" href="plugin/highlight/monokai.css">
+	</head>
+	<body>
+		<div class="reveal">
+			<div class="slides">
+				<section class="title-slide">
+          <div id="Eye_1" class="eye-outside">
+            <div class="pupil"></div>
+          </div>
+          <div id="Eye_2" class="eye-outside">
+            <div class="pupil"></div>
+          </div>
+          <div id="Eye_3" class="eye-outside large">
+            <div class="pupil"></div>
+          </div>
+          <div id="Eye_4" class="eye-outside">
+            <div class="pupil"></div>
+          </div>
+          <div id="Eye_5" class="eye-outside">
+            <div class="pupil"></div>
+          </div>
+          <div id="Eye_6" class="eye-outside large">
+            <div class="pupil"></div>
+          </div>
+					<h1>
+						<span>Accessibility in</span><br> 
+						<strong>
+              <span>
+                Everything
+                <span class="outline">Everything</span>
+              </span>
+              <span>
+                Everywhere
+                <span class="outline">Everywhere</span>
+              </span>
+              <span>
+                All at Once
+                <span class="outline">All at Once</span>
+              </span>
+            </strong>
+					</h1>
+          <h2>An overview of accessibility and how it helps everyone.</h2>
+					<aside class="notes">
+						<p>Welcome everyone! Today I would like to talk about Accessibility in Everything, Everywhere, All at Once:</p>
+            <p>We will discuss what accessibility means,<br>
+              how it effects the daily lives of everyone everywhere,<br> 
+              and how it aligns with OneMain's future.
+            </p>
+            <p>I hope this presentation raises lots of questions, so write down any that come to you and we will try to answer them at the end. I also hope it spurs an on-going discussion about Accessibility at OneMain, and its impact on the lives of everyone. Emphasis on EVERYONE.</p>
+					</aside>
+				</section>
+				<section class="toc">
+					<p>Accessibility in...</p>
+					<ol>
+            <li>Real Life</li>
+						<li>Definition</li>
+						<li>the Current State of OMF</li>
+						<li>Past Lawsuits</li>
+						<li>the OMF Brand & Strategy</li>
+						<li>User Testing</li>
+						<li>Development & Automation</li>
+						<li>Testing Environments</li>
+						<li>Asset Management</li>
+						<li>Success Stories</li>
+						<li>Conclusion</li>
+					</ol>
+					<aside class="notes">
+						<p>We will cover a number of topics, such as:</p> 
+						<p>What accessibility actually is and who it helps.</p>
+						<p>The legal impact of non-compliance.</p>
+						<p>How we can all benefit from adopting good a11y policies and strategies</p>
+						<p>How we are going to implement it in our product pipeline</p>  
+						<p>Etc.</p>
+            <p>Some parts are going to be hyper specific to certain jobs and roles at OneMain. When we get into the weeds a bit, I encourage others to stay engaged. Learn what your co-worker handles daily. This will only help us all grow, knowing how to have bookend discussions with peers in different lanes.</p>
+            <p>But I want to start with a personal story.</p>  
+					</aside>
+				</section>
+
+        <section>
+					<h3>Accessibility in <span class="highlight">Real Life</span></h3>
+					<section>
+            <div class="height-with-header flexbox align-vertical padded small font-size-large">
+              <div style="flex: 1 1 50%;">
+                <img src="images/me-2.jpg" alt="Carey in front of a Storm Trooper replica">
+              </div>
+							<p style="flex: 1 1 50%;">Me.</p>
+            </div>
+            <aside class="notes">
+              <p>This is me. I am this guy.</p>
+              <p>My name is Carey Estes.</p>
+              <p>I am an Accessibility Engineer for OneMain and a Star Wars fan.</p>
+            </aside>
+          </section>
+
+          <section data-auto-animate>
+            <div class="height-with-header flexbox column align-left padded small font-size-large">
+							<div class="flexbox" style="flex-direction: column;height: calc(100vh - 63px);">
+                <div class="flexbox align-vertical" style="flex: 1 1 33%">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/ms-delta.jpg" class="max30" alt="A meandering road in the Mississippi Delta">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">Everything is flat.</p>
+                </div>
+              </div>
+            </div>
+            <aside class="notes">
+              <p>First, a little about me.</p>
+              <p>I am from, and currently live in the Mississippi Delta, where everything is flat, however I have lived all over. That is my brother-in-law in that combine cutting rice.</p>
+            </aside>
+          </section>
+          
+          <section data-auto-animate>
+            <div class="height-with-header flexbox column align-left padded small font-size-large">
+							<div class="flexbox" style="flex-direction: column;height: calc(100vh - 63px);">
+                <div class="flexbox align-vertical" style="flex: 1 1 33%">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/ms-delta.jpg" class="max30" alt="A meandering road in the Mississippi Delta">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">Everything is flat.</p>
+                </div>
+                <div class="flexbox align-vertical" style="flex: 1 1 33%">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/bully.jpg" class="max30" alt="Bully, the Mississippi State mascot">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">Hail State! Go Dawgs! </p>
+                </div>
+              </div>
+            </div>
+            <aside class="notes">
+              <p>I received my Masters and Bachelors degree from Mississippi State University</p>
+            </aside>
+          </section>
+          
+          <section data-auto-animate>
+            <div class="height-with-header flexbox column align-left padded small font-size-large">
+							<div class="flexbox" style="flex-direction: column;height: calc(100vh - 63px);">
+                <div class="flexbox align-vertical" style="flex: 1 1 33%">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/ms-delta.jpg" class="max30" alt="A meandering road in the Mississippi Delta">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">Everything is flat.</p>
+                </div>
+                <div class="flexbox align-vertical" style="flex: 1 1 33%">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/bully.jpg" class="max30" alt="Bully, the Mississippi State mascot">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">Hail State! Go Dawgs! </p>
+                </div>
+                <div class="flexbox align-vertical" style="flex: 1 1 33%">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/visual-designer.jpg" class="max30" alt="Illustration of an eye, being an icon of a visual designer">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">Visual Designer & Animator</p>
+                </div>
+              </div>
+            </div>
+            <aside class="notes">
+              <p>Both of my degrees are in the visual arts and motion graphics, one in Graphic Design and the other in Electronic Visualization.</p>
+              <p>Next, I would like to introduce you to the dark side.</p>
+            </aside>
+          </section>
+
+          <section>
+            <div class="height-with-header flexbox small padded font-size-large">
+							<div class="flexbox" style="flex-direction: column;height: calc(100vh - 63px);">
+                <div class="flexbox" style="height: 100vh;">
+                  <div class="flexbox align-vertical" style="flex: 1 1 40%;">
+                    <img src="images/staph.jpg" alt="A microscopic view of Staphylococcus aureus">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">Staphylococcus Aureus.</p>
+                </div>
+            </div>
+            <aside class="notes">
+              <p>This is Staphylococcus Aureus.</p>
+              <p>A species of Bacterial Conjunctivitis.</p>
+              <p>He will play a bigger role a little later in this story.</p>
+            </aside>
+          </section>
+
+          <section data-auto-animate>
+            <div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div class="flexbox" style="flex-direction: column;height: calc(100vh - 63px);">
+                <div class="flexbox align-vertical" style="flex: 1 1 50%">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/jedi-youngling.jpg" alt="Jedi Younglings in light saber training">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">So young and full of hope.</p>
+                </div>
+            </div>
+            <aside class="notes">
+              <p>Long, long ago, way back to 2006, I was in my final year of Design School, which meant loads of work and critiques.</p>
+            </aside>
+          </section>
+          
+          <section data-auto-animate>
+            <div class="height-with-header flexbox align-vertical small padded font-size-large">
+							<div class="flexbox" style="flex-direction: column;height: calc(100vh - 63px);">
+                <div class="flexbox align-vertical" style="flex: 1 1 50%">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/jedi-youngling.jpg" alt="Jedi Younglings in light saber training">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">So young and full of hope.</p>
+                </div>
+                <div class="flexbox align-vertical" style="flex: 1 1 50%">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/luke-loses-arm.jpg" alt="Luke Skywalker's arm getting severed.">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">X-Acto Blade + Mat board = Blood</p>
+                </div>
+            </div>
+            <aside class="notes">
+              <p>After a long  night of Adobe, mat board, rubber cement, and Xacto wounds, I went to bed.</p>
+            </aside>
+          </section>
+          
+          <section data-auto-animate>
+            <div class="height-with-header flexbox column align-left padded small font-size-large">
+							<div class="flexbox" style="flex-direction: column;height: calc(100vh - 63px);">
+                <div class="flexbox align-vertical" style="flex: 1 1 50%">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/grogu.jpg" class="max30" alt="Grogu squinting in the light">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">So bright. Could you turn off the light please?</p>
+                </div>
+              </div>
+            </div>
+            <aside class="notes">
+              <p>When I woke the next morning, I could barely keep my eyes open. Any light caused intense pain.</p>
+              <p>I could only keep them open for a few seconds at a time, before the light became too much.</p>
+              <p>I knew I needed to go to the hospital, but I couldn't drive, so I called a friend to drive me to the student clinic. </p>
+              <p>The doctor said I has a viral form of conjunctivitis. He gave me some drops and sent me home.</p>
+            </aside>
+          </section>
+          
+          <section data-auto-animate>
+            <div class="height-with-header flexbox column align-left padded small font-size-large">
+							<div class="flexbox" style="flex-direction: column;height: calc(100vh - 63px);">
+                <div class="flexbox align-vertical" style="flex: 1 1 50%">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/grogu.jpg" class="max30" alt="Grogu squinting in the light">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">So bright. Could you turn off the light please?</p>
+                </div>
+                <div class="flexbox align-vertical" style="flex: 1 1 50%">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/mace.jpg" class="max30" alt="Head shot of Mac Windu, Jedi Master.">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">Professors: Doubtful and Unsympathetic.</p>
+                </div>
+              </div>
+            </div>
+            <aside class="notes">
+              <p>I emailed my unsympathetic professors about my predicament, along with the Dr. note.</p> 
+              <p>Graduation was a month away. I didn't have time to sit in the dark and do nothing, but the Doc said it would only be be a few days. The virus would run its course and I would soon be back, hating on Papyrus.</p>
+              <p>But after a couple of days, I wasn't back. I was completely blind.</p>
+              <p>Now it should be noted, this sense of "seeing black" is not how non-sighted individuals actually experience blindness, but in this relative scenario, it was akin to being blind. Technically this is "low-vision" but I digress.</p>
+              <p>I could no longer open my eyes without intense pain, and when I did, there was no light coming through. It was just all black with occasional cloudy shapes.</p>
+              <p>I was terrified. I was a <em>visual designer</em>, that could not <em>see</em>.</p>
+              <p>I went back to the doctor and had a full workup done. He concluded that it was NOT a viral infection, but bacterial. None other than our friend...</p>
+              <p>Next Slide</p>
+            </aside>
+          </section>
+          
+          <section data-auto-animate>
+            <div class="height-with-header flexbox column align-left padded small font-size-large">
+							<div class="flexbox" style="flex-direction: column;height: calc(100vh - 63px);">
+                <div class="flexbox align-vertical" style="flex: 1 1 33%;">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/staph.jpg" class="max30" alt="A microscopic shot of Staphylococcus aureus">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">Player 2 has entered the game.</p>
+                </div>
+              </div>
+            </div>
+            <aside class="notes">
+              <p>Staphylococcus aureus. In the 4 days of taking viral medication, the bacteria infection had progressed dramatically. The Doc said he had not seen a case this severe.</p>
+            </aside>
+          </section>
+          
+          <section data-auto-animate>
+            <div class="height-with-header flexbox column align-left padded small font-size-large">
+							<div class="flexbox" style="flex-direction: column;height: calc(100vh - 63px);">
+                <div class="flexbox align-vertical" style="flex: 1 1 33%;">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/staph.jpg" class="max30" alt="A microscopic shot of Staphylococcus aureus">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">Player 2 has entered the game.</p>
+                </div>
+                <div class="flexbox align-vertical" style="flex: 1 1 33%;">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/bb8-thumbs-up.jpg" class="max30" alt="BB-8 droid giving a thumbs up">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">Cool.</p>
+                </div>
+              </div>
+            </div>
+            <aside class="notes">
+              <p><em>Cool.</em></p>
+              <p>I got some new meds that I was assured would work, but it was going to take awhile.</p>
+            </aside>
+          </section>
+          
+          <section data-auto-animate>
+            <div class="height-with-header flexbox column align-left padded small font-size-large">
+							<div class="flexbox" style="flex-direction: column;height: calc(100vh - 63px);">
+                <div class="flexbox align-vertical" style="flex: 1 1 33%;">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/staph.jpg" class="max30" alt="A microscopic shot of Staphylococcus aureus">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">Player 2 has entered the game.</p>
+                </div>
+                <div class="flexbox align-vertical" style="flex: 1 1 33%;">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/bb8-thumbs-up.jpg" class="max30" alt="BB-8 droid giving a thumbs up">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">Cool.</p>
+                </div>
+                <div class="flexbox align-vertical" style="flex: 1 1 33%;">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/chirrut.jpg" class="max30" alt="Chirrut Imwe with his bow staff">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">I am one with the Force, the Force is one with me.</p>
+                </div>
+              </div>
+            </div>
+            <aside class="notes">
+              <p>It took two weeks.</p>
+              <p>For the next week, I remained completely blind. </p>
+            </aside>
+          </section>
+
+          <section style="width: 100vw; height: 100vh; background-image: url(images/chirrut-walking.jpeg); background-position: center; background-size: cover;">
+            <aside class="notes">
+              <p>I had to learn how to do basic things without sight, like get around my apartment, call someone on the phone, eat food.</p>
+              <p>But the hardest thing was to find things to do in between those basic things.</p>
+              <p>My life had been wrapped up in computer screens, and drawings, and video cameras, and emails, and everything...and <em>everything</em> was tied to sight.</p>
+              <p>I quickly realized just <em>HOW</em> much my life was coupled with the ability to see. It almost felt like without sight, my life was nothing. If I couldn't see, I couldn't do <em>ANYTHING</em>. It was strange to feel your life get cut down to a single common denominator.</p>
+              <p>So for the next week, in a borderline depressive state, I sat in my room and listened to sad music, or what my friend calls "cry music" like Elliott Smith and The Cure. I was <strong>really</strong> leaning into broken artist vibe.</p>
+            </aside>
+          </section>
+          
+          <section data-auto-animate>
+            <div class="height-with-header flexbox column align-left padded small font-size-large">
+							<div class="flexbox" style="flex-direction: column;height: calc(100vh - 63px);">
+                <div class="flexbox align-vertical" style="flex: 1 1 33%;">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/han-shapes.jpg" class="max30" alt="Han Solo slowly getting his vision back on the way to the Sarlacc pit.">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">Blurry Shapes.</p>
+                </div>
+            </div>
+            <aside class="notes">
+              <p>The next week I noticed when I opened my eyes, I was starting to see slight shapes. It was similar to having on a blindfold and someone waving a flashlight towards your face.</p>
+              <p>As the week progressed, the shapes took sharper form, and I could make out specific things in the room. Desks, couches, refrigerators, cars.</p>
+            </aside>
+          </section>
+          
+          <section data-auto-animate>
+            <div class="height-with-header flexbox column align-left padded small font-size-large">
+							<div class="flexbox" style="flex-direction: column;height: calc(100vh - 63px);">
+                <div class="flexbox align-vertical" style="flex: 1 1 33%;">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/han-shapes.jpg" class="max30" alt="Han Solo slowly getting his vision back on the way to the Sarlacc pit.">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">Blurry Shapes.</p>
+                </div>
+                <div class="flexbox align-vertical" style="flex: 1 1 33%;">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/maz.jpg" class="max30" alt="Maz Kenada adjusting her glasses.">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">EUREKA!</p>
+                </div>
+            </div>
+            <aside class="notes">
+              <p>By the end of the week, my sight had fully returned. I remember the first thing I saw clearly. It was my cat. He jumped up on the bed, as he would do every morning to wake me up. I opened my eyes and could see him clearly. It was an undescribable feeling, but the best way I can describe it is that feeling when you walk out into the sun, and that euphoric wave washes over you.</p>
+            </aside>
+          </section>
+          
+          <section data-auto-animate>
+            <div class="height-with-header flexbox column align-left padded small font-size-large">
+							<div class="flexbox" style="flex-direction: column;height: calc(100vh - 63px);">
+                <div class="flexbox align-vertical" style="flex: 1 1 33%;">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/han-shapes.jpg" class="max30" alt="Han Solo slowly getting his vision back on the way to the Sarlacc pit.">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">Blurry Shapes.</p>
+                </div>
+                <div class="flexbox align-vertical" style="flex: 1 1 33%;">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/maz.jpg" class="max30" alt="Maz Kenada adjusting her glasses.">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">EUREKA!</p>
+                </div>
+                <div class="flexbox align-vertical" style="flex: 1 1 33%;">
+                  <div style="flex: 1 1 40%;">
+                    <img src="images/empire-last-scene.jpg" class="max30" alt="Luke, Leia, C3-PO, and R2-D2 looking out of a starship at a galaxy.">
+                  </div>
+                  <p class="flexbox align-vertical" style="flex: 1 1 60%;">So how do we do this?</p>
+                </div>
+            </div>
+            <aside class="notes">
+              <p>My sight fully returned within the next couple of days, and the day to day activities went back as before, but I never forgot the struggle, the absolute fury from trying to do the most common daily tasks.</p>
+              <p>My two week stint in the darkness is what some of our customers experience everyday, and thats why it is imperative to commit to a fully accessible experience. So, how do we do this?</p>
+            </aside>
+          </section>
+
+        </section>
+
+				<section class="height-100">
+					<blockquote class="centered">Practice makes progress</blockquote>
+					<aside class="notes">
+						<p>We will get better by doing. It will be a constant effort, but will pay high dividends.</p>
+						<p>Every step, Every win, Every update, Every pixel, every line of code, <strong>where a11y is considered</strong>, is a step in the right direction.</p>
+					</aside>
+				</section>
+
+				<section>
+					<div class="title-slide height-100 flexbox align-vertical align-horizontal">
+						<h2 class="">What is Accessibility?</h2>
+					</div>
+					<aside class="notes">
+						<p>Lets start off with basic definitions and some stats. </p>
+					</aside>
+				</section>
+
+        <section>
+					<h3>Accessibility in <span class="highlight">Definition</span></h3>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>Accessible: capable of being reached</p>
+                <p><small>Source: <a target="_blank" href="https://www.merriam-webster.com/dictionary/accessible">Merriam Webster</a></small></p>
+                <p>Web accessibility means that websites, tools, and technologies are designed and developed so that people with disabilities can perceive, understand, navigate, and interact and contribute to the Web</p>
+                <p>A common acronym is POUR: Perceivable. Operable. Understandable. Robust. </p>
+                <p><small>Source: <a target="_blank" href="https://www.w3.org/WAI/fundamentals/accessibility-intro/">W3C</a></small></p>
+							</div>
+						</div>
+            <aside class="notes">
+              <p>To be accessible means to capable of being reached.</p>
+              <p>More specifically, in web terms, it means that websites, tools, and technologies are designed and developed so that people with disabilities can perceive, understand, navigate, and interact and contribute to the Web.</p>
+              <p>A common acronym you will often see is POUR. The experience must be Perceivable, Operable, Understandable, and Robust. These principles guide how we design and develop our products. </p>
+              <p>Perceivable meaning the user can identify with the content and interactive elements by using their available senses.</p>
+              <p>Operable which means the user can effectively use the controls and other interactive elements.</p>
+              <p>Understandable, which is structuring and writing content that the user can comprehend using common patterns.</p>
+              <p>and Robust, which means the content can be interpreted by a wide variety of users with many types of interactive technology, such as browsers, screen readers, keyboards, etc.</p>
+            </aside>
+					</section>
+				</section>
+				
+				<section>
+					<h3>Accessibility in <span class="highlight">Definition</span></h3>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>15% of the global population has some kind of disability. <br>Thats over <strong><u>1 BILLION</u></strong> people.</p>
+								<p><small>Source: <a target="_blank" href="http://www.who.int/mediacentre/factsheets/fs352/en/">World Health Organization</a> | <a target="_blank" href="https://www.cdc.gov/ncbddd/disabilityandhealth/infographic-disability-impacts-all.html#:~:text=61%20million%20adults%20in%20the,have%20some%20type%20of%20disability.">CDC</a></small></p>
+								
+								<p>26% (+ 40 Million) of adults in the United States have a disability that affects their daily lives.</p>
+								<p><small>Source: <a target="_blank" href="https://www.cdc.gov/ncbddd/disabilityandhealth/infographic-disability-impacts-all.html#:~:text=61%20million%20adults%20in%20the,have%20some%20type%20of%20disability.">CDC</a></small></p>
+							</div>
+						</div>
+            <aside class="notes">
+              <p>And here are some interesting stats...</p>
+              <p>15% of the global population has some kind of disability. <br>Thats more than <strong><u>1 BILLION</u></strong> people.</p>
+              <p>The CDC has documented that 26%, approximately 40 million adults in the US have a disability that effects their daily life.</p>
+            </aside>
+					</section>
+					
+          <section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>62% of adults with a disability say they own a desktop or laptop computer.</p>
+								<p><small>Source: <a target="_blank" href="https://www.pewresearch.org/fact-tank/2021/09/10/americans-with-disabilities-less-likely-than-those-without-to-own-some-digital-devices/">Pew Research Center</a></small></p>
+								<p>54% of adults living with a disability go online.</p>
+								<p><small>Source: <a target="_blank" href="https://www.practicalecommerce.com/Accessibility-How-Many-Disabled-Web-Users-Are-There">Princeton Survey Research Associates International</a></small></p>
+							</div>
+						</div>
+            <aside class="notes">
+              <p>According to Pew Research, 62% of adults with a disability say they own a desktop or laptop computer.</p>
+              <p>54% of adults living with a disability go online.</p>
+            </aside>
+					</section>
+					
+          <section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>75% of Americans with disabilities report using the internet on a daily basis.</p>
+								<p><small>Source: <a target="_blank" href="https://www.pewresearch.org/fact-tank/2021/09/10/americans-with-disabilities-less-likely-than-those-without-to-own-some-digital-devices/">Pew Research Center</a></small></p>
+								<p>The WHO predicts that by 2030, more than 2 billion people will need assistive technology.</p>
+								<p><small>Source: <a target="_blank" href="https://www.who.int/en/news-room/fact-sheets/detail/assistive-technology">World Health Organization</a></small></p>
+								<p>The total after-tax disposable income for working-age people with disabilities is about <strong><u>$490  billion</u></strong>.</p>
+								<p><small>Source: <a target="_blank" href="https://www.air.org/sites/default/files/2022-03/Hidden-Market-Spending-Power-of-People-with-Disabilities-April-2018.pdf">American Institutes for Research</a></small></p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>75% of Americans with disabilities use the internet daily.</p>
+							<p>and by 2030 over 2 billion people will leverage assistive tech to experience the web.</p>
+							<p>As you can see, there are many people out there that benefit from good a11y practices.</p>
+							<p>This last stat, the disposable income of working age people with disabilities, after tax, is around 490 Billion.</p>
+							<p>shows these people have money to spend.</p>
+							<p>If you provide them with a great user experience, the ROI is very high</p>
+              <p>Next, lets discuss the types of disability</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small">
+							<img width="60%" src="images/a11y-4-all.png" alt="Different types of users of accessibility, a person with one arm, an arm injury, and a new parent holding a baby.">
+						</div>
+						<aside class="notes">
+							<p>Disability is not binary, it's on a spectrum.</p>
+							<p>Disabilities are not always permanent or specific. They are situational and always changing.</p>
+							<p>These three individuals all have very different circumstances but would encounter similar experiences when interacting with the world.</p>
+              <p>Whether it be an individual who has lost an arm, injured their arm, or just have to carry a newborn around constantly.</p>
+              <p>Keep this in mind when considering the reach of accessibility.</p>
+              <p>I often get asked, "well, do we know how many blind people USE our site?" </p>
+              <p>While that is a valid question, it's very reductive in what accessibility means to our broad user base.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<img width="50%" src="images/curb-cut.jpeg" alt="Curb cut of the sidewalk allowing easy access for a wheeled apparatus.">
+								<p>The Curb-Cut Effect is a vibrant illustration of how laws and programs designed to benefit vulnerable groups, such as the disabled or people of color, result in benefiting all.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Here's a quick story:</p>
+							<p>One evening in the early 1970s, Michael Pachovas and a few friends wheeled themselves to a curb in Berkeley, Calif., poured cement into the form of a crude ramp, and rolled off into the night. This was a political act, a gesture of defiance. They were threatened with being arrested. It was also pragmatic. The new sloping curbs provided the disabled community with something invaluable: mobility. Thus, the first curb cut was created.</p>
+
+							<p>Back then, getting around the streets in Berkeley was practically an obstacle course. Having sloped curbs gave wheelchair users the ability to easily manuever through the street.</p>
+							
+							<p>It was noticed immediately that this was an improvement, not for a singular or particular group, but became invaluable for many people.</p>
+
+							<p>Curb cuts on sidewalks made it easier for people pushing strollers, trollies, dollies, and the elderly with walkers.</p>
+
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<h4>Accessibility helps <u>everyone</u>.</h4>
+								<p>A11y features are designed to improve the lives of everyone, not just a permanent set of individuals.</p>
+								<p>A11y is an ever changing human state. A customer that could see perfectly last month may not be able to the following month or year.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Just like curb cuts, a11y helps the masses.</p>
+							<p>Similar to the permanent to situational scale we saw earlier, a11y helps <strong>many</strong> people with <i>different</i> scenarios. Those scenarios may be different but their experience should remain consistent.</p>
+							<p>There is also a temporal quality to consider. People, humans, are always changing.</p>
+							<p>A persons vision may change from one month to another, or over the course of a few years. As those changes occur, they will be looking for new pathways to interacting with the world, as their old ways are no longer effective.</p>
+							<p>If these pathways have already been considered and in place, that person will always have access to what they need.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<p>Accessible websites can be incredibly useful for people with <u>temporary disabilities</u> and <u>situational disabilities</u>, such as:</p> 
+								<ul>
+									<li class="flexbox align-vertical">
+										<svg viewBox="0 0 31.773 31.773" class="icon">
+											<path d="M9.856,11.157c1.003,0.971,2.061,1.979,3.123,3.008c1.388-0.204,2.769-0.446,4.168-0.61    c-1.563-1.696-3.058-3.454-4.491-5.073c-1.442-1.64-2.295-3.64-3.269-5.123C8.912,2.605,8.404,1.982,7.919,1.466    c-0.471-0.529-0.998-0.88-1.503-1.104C5.408-0.08,4.475,0.007,4.475,0.007L2.45,0.854C1.323,1.328,0.75,2.578,1.131,3.74    c0.061,0.185,0.133,0.381,0.217,0.589c0.731,1.72,2.808,2.82,3.537,3.331C6.323,8.7,8.284,9.641,9.856,11.157z"/><path d="M30.76,25.482c0-1.562-1.222-2.833-2.729-2.833c-0.441,0-0.857,0.108-1.227,0.301c-0.196-0.084-0.385-0.186-0.551-0.312    c-0.661-0.575-1.32-1.25-2.051-1.938c-0.72-0.691-1.479-1.426-2.266-2.185c-1.226-1.196-2.479-2.5-3.726-3.829    c-1.395,0.101-2.771,0.321-4.145,0.544c0.233,0.231,0.469,0.452,0.7,0.687c1.639,1.649,3.241,3.338,4.697,4.965    c0.723,0.818,1.418,1.61,2.081,2.362c0.651,0.758,1.297,1.45,1.844,2.136c0.238,0.35,0.37,0.778,0.483,1.201    c-0.411,0.547-0.657,1.23-0.657,1.979c0,1.775,1.386,3.214,3.095,3.214c1.708,0,3.095-1.438,3.095-3.214    c0-0.203-0.02-0.401-0.054-0.596C30.191,27.481,30.76,26.552,30.76,25.482z"/><path d="M20.562,10.946c0.124,0.157,0.308,0.24,0.495,0.24c0.134,0,0.269-0.041,0.383-0.132l5.508-4.275    c0.272-0.213,0.322-0.605,0.11-0.877c-0.211-0.273-0.604-0.325-0.878-0.11l-5.507,4.274C20.399,10.279,20.35,10.673,20.562,10.946    z"/><path d="M16.533,9.452c0.056,0.3,0.318,0.51,0.614,0.51c0.038,0,0.076-0.004,0.115-0.01c0.34-0.065,0.563-0.393,0.499-0.731    L16.617,3.12c-0.065-0.342-0.391-0.563-0.731-0.501c-0.339,0.062-0.563,0.392-0.498,0.729L16.533,9.452z"/><path d="M20.977,14.099c-0.104,0.329,0.076,0.681,0.405,0.786l5.917,1.881c0.064,0.021,0.128,0.029,0.19,0.029    c0.266,0,0.512-0.171,0.596-0.437c0.104-0.328-0.077-0.681-0.406-0.785l-5.917-1.883C21.435,13.589,21.08,13.769,20.977,14.099z"/><path d="M19.123,9.847c0.039,0.006,0.076,0.01,0.113,0.01c0.298,0,0.561-0.212,0.615-0.516l0.729-4.014    c0.062-0.341-0.163-0.666-0.503-0.728c-0.338-0.053-0.667,0.163-0.727,0.504l-0.73,4.016C18.559,9.458,18.784,9.784,19.123,9.847z    "/><path d="M26.025,13.166c0.013,0.002,0.025,0.002,0.04,0.002c0.328,0,0.603-0.256,0.624-0.585c0.022-0.347-0.239-0.646-0.584-0.665    l-4.073-0.262c-0.35-0.024-0.642,0.238-0.664,0.585c-0.021,0.346,0.239,0.642,0.584,0.665L26.025,13.166z"/><path d="M11.051,18.183c-0.212-0.271-0.604-0.321-0.878-0.108L4.667,22.35c-0.273,0.212-0.323,0.604-0.111,0.878    c0.124,0.159,0.309,0.242,0.495,0.242c0.134,0,0.269-0.043,0.383-0.133l5.507-4.275C11.214,18.85,11.265,18.457,11.051,18.183z"/><path d="M15.081,19.677c-0.063-0.34-0.383-0.562-0.73-0.499c-0.34,0.062-0.564,0.392-0.499,0.73l1.145,6.102    c0.055,0.301,0.318,0.511,0.613,0.511c0.038,0,0.077-0.003,0.117-0.011c0.34-0.063,0.563-0.392,0.5-0.729L15.081,19.677z"/><path d="M10.041,15.466c0.265,0,0.512-0.169,0.597-0.436c0.105-0.328-0.078-0.682-0.407-0.786l-5.917-1.882    c-0.328-0.102-0.681,0.077-0.787,0.407c-0.105,0.328,0.078,0.68,0.408,0.785l5.917,1.881C9.915,15.456,9.979,15.466,10.041,15.466    z"/><path d="M12.489,19.283c-0.338-0.056-0.667,0.163-0.728,0.503l-0.731,4.015c-0.062,0.343,0.164,0.666,0.504,0.729    c0.038,0.007,0.075,0.011,0.112,0.011c0.297,0,0.56-0.212,0.615-0.513l0.731-4.016C13.055,19.67,12.831,19.345,12.489,19.283z"/><path d="M5.588,15.962c-0.337-0.038-0.643,0.24-0.665,0.585c-0.021,0.347,0.24,0.644,0.585,0.665l4.073,0.261    c0.014,0.001,0.027,0.001,0.041,0.001c0.328,0,0.604-0.255,0.625-0.587c0.022-0.346-0.24-0.642-0.585-0.663L5.588,15.962z"/>
+										</svg> 
+										<span>A broken arm</span>
+									</li>
+									<li class="flexbox align-vertical">
+										<svg viewBox="0 0 24 24" class="icon">
+											<path d="M12 4.998c-1.836 0-3.356.389-4.617.971L3.707 2.293 2.293 3.707l3.315 3.315c-2.613 1.952-3.543 4.618-3.557 4.66l-.105.316.105.316C2.073 12.382 4.367 19 12 19c1.835 0 3.354-.389 4.615-.971l3.678 3.678 1.414-1.414-3.317-3.317c2.614-1.952 3.545-4.618 3.559-4.66l.105-.316-.105-.316c-.022-.068-2.316-6.686-9.949-6.686zM12.043 7H12a5 5 0 0 1 5 5 4.894 4.894 0 0 1-.852 2.734l-.721-.721A3.919 3.919 0 0 0 16 11.999c0-.474-.099-.925-.255-1.349A.985.985 0 0 1 15 11a1 1 0 0 1-1-1c0-.439.288-.802.682-.936A3.965 3.965 0 0 0 12 7.999c-.735 0-1.419.218-2.015.572l-.72-.72C10.053 7.326 10.982 7 12 7h-.043L12 6.998l.043.002zm-7.969 4.999c.103-.235.274-.586.521-.989l5.867 5.867c-4.213-.647-5.939-3.842-6.388-4.878zm9.247 4.908-7.48-7.48a8.146 8.146 0 0 1 1.188-.984l8.055 8.055a8.835 8.835 0 0 1-1.763.409z"/>
+										</svg>
+										<span>Temporary vision loss</span>
+									</li>
+									<li class="flexbox align-vertical">
+										<svg viewBox="0 0 540.636 540.635" class="icon">
+											<g><path d="M444.778,327.536c15.462-9.086,20.636-28.984,11.561-44.457C417.773,217.413,346.562,176.61,270.491,176.61   c-76.299,0-147.626,40.975-186.134,106.947c-9.046,15.48-3.815,35.371,11.676,44.428c5.145,3.002,10.777,4.436,16.342,4.436   c11.169,0,22.042-5.775,28.085-16.111c26.909-46.102,76.739-74.732,130.041-74.732c53.13,0,102.874,28.506,129.821,74.406   C409.406,331.456,429.335,336.61,444.778,327.536z"/><path d="M62.172,286.952c36.538-82.209,118.259-135.319,208.214-135.319c89.831,0,171.503,53.043,208.099,135.118   c7.307,16.391,26.508,23.734,42.889,16.457c16.39-7.305,23.733-26.508,16.447-42.888   C490.812,154.846,385.825,86.684,270.386,86.684c-115.592,0-220.617,68.257-267.578,173.894   c-7.287,16.39,0.096,35.592,16.486,42.868c4.284,1.904,8.769,2.812,13.177,2.812C44.912,306.249,56.789,299.047,62.172,286.952z"/><path d="M270.386,268.591c-56.256,0-107.042,35.478-126.417,88.28c-6.177,16.84,2.477,35.496,19.307,41.674   c12.011,4.381,24.872,1.158,33.555-7.105c5.775,35.439,36.452,62.512,73.536,62.512c37.017,0,67.655-26.996,73.517-62.367   c5.996,5.719,14.028,8.969,22.386,8.969c3.72,0,7.487-0.641,11.179-1.988c16.84-6.178,25.484-24.824,19.316-41.664   C377.42,304.079,326.633,268.591,270.386,268.591z M307.068,384.221c3.806,3.807,3.806,9.982,0,13.779   c-3.806,3.807-9.983,3.807-13.779,0l-22.96-22.959L247.369,398c-3.796,3.807-9.974,3.807-13.77,0   c-3.815-3.797-3.815-9.973,0-13.779l22.959-22.949l-22.959-22.961c-3.815-3.814-3.815-9.973,0-13.779   c3.796-3.805,9.974-3.805,13.77,0l22.959,22.951l22.96-22.951c3.796-3.805,9.974-3.805,13.779,0c3.806,3.807,3.806,9.975,0,13.779   l-22.96,22.961L307.068,384.221z"/>
+											</g>
+										</svg>
+										<span>Poor internet connection</span>
+									</li>
+									<li class="flexbox align-vertical">
+										<svg viewBox="0 0 207.628 207.628" class="icon">
+											<circle cx="103.814" cy="103.814" r="45.868"/><path d="M103.814,157.183c-29.427,0-53.368-23.941-53.368-53.368s23.941-53.368,53.368-53.368s53.368,23.941,53.368,53.368  S133.241,157.183,103.814,157.183z M103.814,65.446c-21.156,0-38.368,17.212-38.368,38.368s17.212,38.368,38.368,38.368  s38.368-17.212,38.368-38.368S124.97,65.446,103.814,65.446z"/><path d="M103.814,39.385c-4.142,0-7.5-3.358-7.5-7.5V7.5c0-4.142,3.358-7.5,7.5-7.5s7.5,3.358,7.5,7.5v24.385  C111.314,36.027,107.956,39.385,103.814,39.385z"/><path d="M103.814,207.628c-4.142,0-7.5-3.358-7.5-7.5v-24.385c0-4.142,3.358-7.5,7.5-7.5s7.5,3.358,7.5,7.5v24.385  C111.314,204.271,107.956,207.628,103.814,207.628z"/><path d="M200.128,111.314h-24.385c-4.142,0-7.5-3.358-7.5-7.5s3.358-7.5,7.5-7.5h24.385c4.142,0,7.5,3.358,7.5,7.5  S204.271,111.314,200.128,111.314z"/><path d="M31.885,111.314H7.5c-4.142,0-7.5-3.358-7.5-7.5s3.358-7.5,7.5-7.5h24.385c4.142,0,7.5,3.358,7.5,7.5  S36.027,111.314,31.885,111.314z"/><path d="M154.676,60.452c-1.919,0-3.839-0.732-5.303-2.197c-2.929-2.929-2.929-7.678,0-10.606l17.243-17.242  c2.929-2.929,7.678-2.93,10.606,0c2.929,2.929,2.929,7.678,0,10.606l-17.243,17.242C158.515,59.72,156.595,60.452,154.676,60.452z"/><path d="M35.709,179.419c-1.919,0-3.839-0.732-5.303-2.197c-2.929-2.929-2.929-7.678,0-10.606l17.243-17.243  c2.929-2.929,7.678-2.929,10.606,0c2.929,2.929,2.929,7.678,0,10.606l-17.243,17.243C39.548,178.687,37.629,179.419,35.709,179.419z  "/><path d="M171.918,179.419c-1.919,0-3.839-0.732-5.303-2.197l-17.243-17.243c-2.929-2.929-2.929-7.678,0-10.606  c2.929-2.929,7.678-2.929,10.606,0l17.243,17.243c2.929,2.929,2.929,7.678,0,10.606  C175.757,178.687,173.838,179.419,171.918,179.419z"/><path d="M52.952,60.452c-1.919,0-3.839-0.732-5.303-2.197L30.406,41.013c-2.929-2.929-2.929-7.677,0-10.606  c2.929-2.929,7.678-2.93,10.606,0l17.243,17.242c2.929,2.929,2.929,7.677,0,10.606C56.791,59.72,54.872,60.452,52.952,60.452z"/>
+										</svg>
+										<span>Browsing a mobile app in direct sunlight</span>
+									</li>
+									<li class="flexbox align-vertical">
+										<svg viewBox="0 0 300.46 300.46" class="icon" style="position: relative;left: -27px;">
+											<circle cx="226.252" cy="40.42" r="23.08"/><path d="M256.05,73.565c-9.647,0-41.975,0-51.469,0l-24.386-2.851l13.127-15.771c3.934-4.727,3.292-11.749-1.435-15.684     c-4.728-3.934-11.749-3.291-15.683,1.435L149.93,72.264c-2.614,3.141-3.298,7.461-1.782,11.256     c1.516,3.794,4.989,6.453,9.047,6.929l39.291,4.594l0.005,192.054c0,7.381,5.983,13.363,13.363,13.363     s13.363-5.982,13.363-13.363V180.284h5.77v106.813c0,7.381,5.983,13.363,13.363,13.363s13.363-5.982,13.363-13.363     l-0.237-187.114c-0.001-1.271,1.016-2.308,2.286-2.331c1.271-0.023,2.326,0.975,2.37,2.245v0.001l0.411,81.812     c0.031,6.131,5.01,11.08,11.135,11.08c0.018,0,0.038-0.001,0.057-0.001c6.15-0.031,11.11-5.042,11.08-11.192l-0.411-81.812     C282.33,85.327,270.508,73.565,256.05,73.565z"/><rect x="274.453" y="34.401" width="9.608" height="10.165"/><path d="M283.502,0c-5.687,0-10.767,2.717-13.016,7.995l7.5,5.331c0.855-0.995,2.018-3.843,5.083-3.843     c1.868,0,3.719,1.091,3.719,3.099c0,3.496-5.852,5.85-7.624,6.818c-4.459,2.316-4.897,5.458-4.897,9.112h9.608     c0-1.408,1.28-2.327,2.758-3.161c4.231-2.387,10.382-4.021,10.382-12.706C297.014,4.314,290.919,0,283.502,0z"/>
+										</svg>
+										<span>Misplaced glasses</span>
+									</li>
+								</ul>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Here are a few other examples of temporary and situational scenarios that would impact a users experience.</p>
+							<p>A broken arm is going to change your level of interaction for a considerable amount of time.</p>
+							<p>Temporary Vision Loss. As someone who has gone blind temporarily, I can attest to the importance of taking this into account. We leverage sight on so many interactions. It's very important to make considerations for those without sight.</p>
+							<p>Internet connection may seem far fetched, but if we create an application environment that requires a fiber connection just to get some info, we are creating barriers for users. Data should always be accessible even if it is in its most basic form.</p>
+							<p>Something as simple as good contrast is important. It doesn't just help those with vision disabilities. It helps anyone who may benefit from it, such as trying to read your phone in the blinding sun.</p>
+							<p>Font scaling helps when you may just need to increase the text size because you can't find your glasses.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>Many users that would not claim to have a disability, but still benefit from accessibility features.</p> 
+								<p>Accessibility is <strong><u>not</u></strong> just about focusing on people that claim they have a specific disability. </p>
+								<p><strong>Thus why it should be a standard across all users, not targeted to a niche group.</strong></p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>In many cases, people use a11y features, but would not claim to have a disability.</p>
+							<p>My mother would not say she is disabled, but uses numerous a11y features on her smartphone, simply because it makes her daily life easier.</p>
+							<p>If you make the font bigger on your phone or browser, you are using an accessibility feature.</p>
+							<p>Good accessibility is about thinking for all, not one.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<h4><img src="images/butwhy.gif" alt="Ryan Reynolds meme asking, But Why?" /></h4>
+								<p>Accessible design can <a href="https://www.boia.org/blog/if-customer-retention-matters-to-your-business-accessibility-should-too">improve customer retention</a> and brand loyalty, and the <a href="https://www.boia.org/blog/the-business-case-for-an-accessible-website">business case for accessibility</a> is strong in every industry.</p>
+								<p>Effecting change starts with accessible and inclusive content guidelines with a set of shared design practices.</p>
+								<p><a target="_blank" href="https://www.w3.org/standards/">Web Accessibility Initiative</a> has great set of general guidelines.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>There is a strong business case for adopting an accessible design and implementation strategy because there is direct evidence that it improves customer retention and brand loyalty.</p>
+							<p>To begin, we start with guidelines and policies, practices and procedures.</p>
+							<p>Thankfully, there are a lot of great resources out there, such as the Web Accessibility Initiative!</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>The 5 A11Y Categories:</h4>
+								<ul>
+									<li>Visual (e.g. non-sighted, myopia, color blindness, etc.)</li>
+									<li>Auditory</li>
+									<li>Motor</li>
+									<li>Cognitive</li>
+									<li>Temporarily disabled users (e. g. one-handed phone users)</li>
+								</ul>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Next, we should discuss the main categories of a11y</p>
+							<p>From a high level, there is Visual, Auditory, Motor, Cognitive (which has been added more recently to the spec) and Temporary Users, which we've discussed already.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<p>Translating those into development, it usually means being concerned about:</p>
+								<ul>
+									<li>Semantics</li>
+									<li>Keyboard inputs</li>
+									<li>Text alternatives</li>
+									<li>Color Contrast</li>
+								</ul>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>These issues are resolved in the development of the site or application by focusing on these common coding practices:</p>
+							<p>Semantics, or using the HTML language elements in the proper manner. If its a button, it needs to be coded as a button, etc</p>
+							<p>Keyboard Input, which assures the user can navigate to any section of the application without needing another input device like mouse or trackpad.</p>
+							<p>Text Alternatives to visual content, such as alternate text tags on images</p>
+							<p>And color contrast to assure the foreground content is legible from the background</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<p>While designing and developing a product, you should always:</p>
+								<ul>
+									<li>Make sure you convey meaning through form, not only color.</li>
+									<li>Make sure your product is resizable.</li>
+									<li>Make sure your content subjects are distinguishable.</li>
+									<li>Make sure you follow the guidelines from the W3C.</li>
+								</ul>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Some things that should always remain priority is not relying on color hue to differentiate functionality</p>
+							<p>Make sure it scales well up and down</p>
+							<p>Design the page so the sections are easily discernable and identifiable</p>
+							<p>and follow the guidelines laid out in the W3C. The information is dense at times, but is easy to understand and recall</p>
+							<p>As discussed, there are many reasons to do these things, but it often helps to see examples from another user's point of view.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Example: Color Blind</h4>
+								<div class="flexbox flexbox_images">
+									<figure>
+										<img src="images/color-blind-none.png" alt="Example of Non Color Blind">
+										<figcaption>Not color blind</figcaption>
+									</figure>
+									<figure>
+										<img src="images/color-blind-protanomaly.png" alt="Example of Protanomoly Color Blindness">
+										<figcaption>Protanomaly</figcaption>
+									</figure>
+									<figure>
+										<img src="images/color-blind-protanopia.png" alt="Example of Protanopia Color Blind">
+										<figcaption>Protanopia</figcaption>
+									</figure>
+									<figure>
+										<img src="images/color-blind-achromatopsia.png" alt="Example of Achromatopsia Color Blind">
+										<figcaption>Achromatopsia</figcaption>
+									</figure>
+								</div>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Here is an example of some of the different color spectrums a person could have</p>
+							<p>As you can see, the types of color blindness vary greatly</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Example: Tunnel Vision</h4>
+								<div class="flexbox flexbox_images">
+									<figure>
+										<img src="images/tv-none.png" alt="OMF site example of user without tunnel vision">
+										<figcaption>Without tunnel vision</figcaption>
+									</figure>
+									<figure>
+										<img src="images/tv-with.png" alt="OMF site example of user with tunnel vision">
+										<figcaption>With tunnel vision</figcaption>
+									</figure>
+								</div>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Another example is tunnel vision, which clearly outlines why its so important to group similar functionality in your design patterns.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p><strong>Accessibility & Inclusion</strong> are human issues that should be resolved, not because of the legal or monetary risk, but because the ability to use the web should be a <strong class="font-size-large"><u>universal right for everyone</u>.</strong></p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>I think the above data proves <strong>Accessibility & Inclusion</strong> are human issues that should be resolved, not because of the legal or monetary risk or value, but because the ability to use the web should be a <strong class="font-size-large"><u>universal right for everyone</u>.</strong></p>
+						</aside>
+					</section>
+				</section>
+
+				<section>
+					<div class="title-slide height-100 flexbox align-vertical align-horizontal">
+						<h2 class="">Where is OMF right now?</h2>
+					</div>
+					<aside class="notes">
+						<p>Next let's discuss where the company is today</p>
+					</aside>
+				</section>
+				
+				<section>
+					<h3>Accessibility in <span class="highlight">the Current State of OMF</span></h3>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>A critical step in A11Y compliance is determining the current status of the company's compliance level or score.</p>
+								<p>Once the audit is complete, a game plan can be drawn up to determine the best course of action.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>The first step is to determine the company current status by running through manual and automated audits on all digital assets and create a course of action.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Assets to be checked in an audit:</h4>
+								<ul>
+									<li>Websites & Applications</li>
+									<li>PDF's</li>
+									<li>HTML Emails</li>
+									<li>Mobile Applications</li>
+								</ul>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>It is important to test all assets, and not just the main website or digital thoroughfares. PDF's, Emails, Mobile Apps, Digital advertisements, all must undergo testing.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>A cursory audit of <strong><u>15</u></strong> OMF assets (Websites & PDF's) have been completed as of today.</p> 
+							</div>
+						</div>
+						<aside class="notes">
+							<p>We have completed 15 audits to date on websites and apps, and many individual pdf's.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<p>List of the most common issues:</p>
+								<h5>Websites</h5>
+								<ul>
+									<li>Background and foreground colors do not have a sufficient contrast ratio.</li>
+									<li>Heading elements are not in sequential order.</li>
+									<li>Form element inputs do not have associated labels.</li>
+									<li>Focusable child elements exists inside a hidden ARIA element.</li>
+								</ul>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Here is the list of the most common issues for OMF.</p>
+              <p>Contrast Issues</p>
+              <p>Heading order</p>
+              <p>Forms lacking labels</p>
+              <p>Un-focusable elements</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<ul>
+									<li>Modals do not get focused or trapped when displayed on-screen.</li>
+									<li>Buttons do not have accessible names.</li>
+									<li>Child ARIA elements do not contain a specific role required by parent ARIA element.</li>
+									<li>Focusable child elements exists inside a hidden ARIA element.</li>
+								</ul>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>Modals not getting focused when active</p>
+              <p>Buttons without text</p>
+              <p>and Poorly written ARIA attributes</p>
+							<p>The great news is these issues are fairly easy to remediate. The major hurdle from here is getting the work done.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h5 style="margin-top: 1em;">PDF's</h5>
+								<ul>
+									<li>Document titles are missing.</li>
+									<li>Images and figures inserted into a pdf are missing alternative text.</li>
+									<li>Headings are not in sequential order and incorrectly nested.</li>
+									<li>Missing table headers.</li>
+								</ul>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>PDF's are a little harder to test, but still most of the common issues I found were easily fixed.</p>
+              <p>Missing titles and alt text and poorly constructed headers</p>
+							<p>There is a wrinkle in pdf remediation because of how we generate them. We are currently working on a solution.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Accessibility Statements</h4>
+								<p>Outside of the technical remedies, OMF should add an Accessibility statement to its digital asset pages.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>I will discuss the DOJ updates in a later slide, but one thing the DOJ has recommended for businesses is to put out an a11y statement.</p>
+							<p>It is imperative OMF get an statement out ASAP and add links to that page in the footer.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded align-vertical small font-size-large">
+							<div>
+								<p>An <u>Accessibility Statement</u> is a declaration of goals and intentions regarding the company's accessibility efforts.</p>
+								<p>It informs the user that the work for a11y compliance is part of a universal business goal and the effort is active and on-going. </p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>This is a simple, public facing declaration, outlining the goals and intentions to keep their assets accessible to all.</p>
+							<p>It is designed to show that a11y is part of the universal business goal and is doing everything it can to act in good faith towards its users.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded align-vertical small font-size-large">
+							<div>
+								<p>It also helps dissuade litigation, as it shows the company is aware of the need for a11y compliance and the needs of users.</p>
+								<p>It is recommended to include a contact method in the statement, as it shows the company is available for further discussion and resolutions.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>This also helps discourage law offices from targeting the business, since it proves the company is aware and working towards solutions.</p>
+							<p>Having a central contact for all a11y concerns is important as well, This helps reinforce the company's pledge to its users.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<p>Statement Examples:</p>
+								<ul>
+									<li><a target="_blank" href="https://www.capitalone.com/accessibility/">Capital One</a></li>
+									<li><a target="_blank" href="https://www.llbean.com/llb/shop/517941?nav=ftlink-hp">LL Bean</a></li>
+									<li><a target="_blank" href="https://www.communityamerica.com/info/accessibility">Community America</a></li>
+								</ul>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Here are a few examples</p>
+							<p>You can see they range in their style and the depth of their content</p>
+						</aside>
+					</section>
+				</section>
+
+				<section>
+					<div class="title-slide height-100 flexbox align-vertical align-horizontal">
+						<h2 class="">What's at risk?</h2>
+					</div>
+					<aside class="notes">
+						<p>Now that we know the what and why, lets discuss the scenario if we choose to do nothing</p>
+					</aside>
+				</section>
+
+				<section>
+					<h3>Accessibility in <span class="highlight">Past Lawsuits</span></h3>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<figure>
+									<img src="images/Ada-Lawsuits-exceed-4000.png" alt="Infographic of growing lawsuits over the last few years" />
+								</figure>
+								<p>A growing number of legal precedents have been made over the last ten years, regarding the legal requirements of accessibility compliance in companies digital assets.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>There have been an increasing number of legal precedents in the last decade regarding the accessibility of websites and such.</p>
+							<p>You can see in the graphic the number of cases is on the rise and shows no indication that it will stop</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>ADA Title III website accessibility lawsuits filed in federal courts <strong><u>increased 14% in 2021</u></strong> aided by a huge November spike in filings.</p>
+								<p><small>Source: <a target="_blank" href="https://www.adatitleiii.com/">Seyfarth.com</a></small></p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>An interesting data point is how the pandemic  increased awareness and issues in businesses as they went fully digital.</p> 
+							<p>Companies were suddenly put in the spotlight and became aware of the accessibility barriers of their sites.</p>
+							<p>That has played a big role in the spike of lawsuit filings in the last couple of years, such as a 14% increase in 2021.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>According to a <a target="_blank" href="http://accessibility.com/">report from Accessibility.com</a>, U.S. businesses received <strong>265,000</strong> website accessibility demand letters in 2020 alone.</p>
+								<p><u>Conservatively</u>, companies that receive ADA demand letters can expect to spend around <strong>$25,000</strong> on legal fees and remediation.
+								</p>
+								<p><small>Source: <a target="_blank" href="https://www.boia.org/blog/why-all-digital-content-needs-to-be-accessible">Bureau of Internet Accessibility</a></small></p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Going back to 2020, 265,000 businesses received demand letters.</p>
+							<p>Just by receiving a letter, the business has to address the issue in some fashion, which leads to a cost to the company. One conservative estimate was these letters cost a company around $25,000 in legal fees and remediation. </p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>The number of U.S. lawsuits alleging that websites, apps and digital videos were inaccessible to people with disabilities <strong>rose 64% in the first half of 2021</strong> from a year earlier.</p>
+								<p>It is predicted that there will be more than <strong>4,000 such lawsuits for all of 2021</strong>, if trends hold.</p>
+								<p><small>Source: <a target="_blank" href="https://www.wsj.com/articles/lawsuits-over-digital-accessibility-for-people-with-disabilities-are-rising-11626369056">WSJ</a></small></p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>In the first half of 2021, the number of lawsuits claiming inaccessibility increased 64% over the previous year.</p>
+							<p>It was predicted when this stat came out that 2021 would see over 4,000 cases by the end of the year, and that proved to be accurate.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p><strong>11 lawsuits are filed every day</strong> in U.S. courts over website inaccessibility.</p>
+								<p><strong>82%</strong> of the top internet e-commerce retailers have been targeted for discrimination over the last four years, alleging that their websites are inaccessible.</p>
+								<p><small>Source: <a target="_blank" href="https://blog.usablenet.com/2021-lawsuit-report-trends-and-findings">UsableNet</a></small></p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>11 a11y related lawsuits are filed per day in the US</p>
+							<p>In the last four years, 82% of businesses have been targeted in some way that there digital assets have accessibility barriers</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>Currently, the legal landscape is dominated by plaintiff firms. These firms are preparing over <strong>30 cases a month</strong>, which indicates a "surf by" method.</p>
+								<p>This means, oftentimes, legal recourse is not coming from <strong>any actual use case</strong>, but using accessibility testing tools to determine the site compliance level, and filing a claim if any issues are found.</p>
+								<p><small>Source: <a target="_blank" href="https://blog.usablenet.com/2021-lawsuit-report-trends-and-findings">UsableNet</a></small></p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>There is a common trend among law firms these days.</p>
+							<p>Which is scouring the web for sites they find inaccessible by way of automated tool. They use that as grounds to file a claim.</p>
+							<p>In most of these cases, the case is not derived from an actual human use case. They are simply shopping for sites that show errors from a WAVE or Lighthouse test.</p>
+							<p>This has led to over 30 cases being prepared every month</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Two of the largest cases in recent years:</h4>
+								<h5 class="flexbox space-between">
+									<figure>
+										<img src="images/dominos.png" alt="Domino's Pizza Logo">
+										<figcaption>Domino's</figcaption>
+									</figure> 
+									<figure>
+										<img src="images/beyonce.png" alt="Beyonce Logo">
+										<figcaption>Beyonce</figcaption>
+									</figure>
+								</h5>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Two of the more popular cases regarding accessibility were Dominos and Beyonce</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Domino's</h4>
+								<p>Guillermo Robles, who is blind, sued the pizza chain in 2016 after he was unable to order from <a target="_blank" href="http://dominos.com/">dominos.com</a> or mobile app using his screen-reader software.</p>
+							</div>
+						</div>
+            <aside class="notes">
+							<p>Guillermo Robles, who is blind, sued the pizza chain in 2016 after he was unable to order a pizza from his phone or desktop using a screen reader.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<p>In June 2021, federal Judge Jesus Bernal ruled that Domino's site <u>violated the Americans with Disabilities Act and the Unruh Civil Rights Act</u>.</p>
+								<p>The court ordered the company to make its website accessible and pay $4,000, plus attorney fees, to Mr. Robles.</p>
+								<p>Considering the length and intensity of the case, the fee award will be <strong><u>substantially higher</u></strong>.</p>
+								<p><small>Source: <a href="https://www.microassist.com/digital-accessibility/dominos-pizza-guillermo-robles/">Microassist</a> | <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/18-1539.html">Supreme Court</a></small></p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>In 2021 the judge ruled in favor of the plaintiff and ordered that Dominos remediate their website issues and pay the plaintiff $4,000 plus attorney fees.</p>
+							<p>Considering this case has been ongoing since 2016, the fees and award will be much higher and it doesn't appear the court is inclined to rule in favor of Dominos.</p>
+							<p>To quote Caroline Casey, founder of The Valuable 500 ---> next slide</p>
+						</aside>
+					</section>
+					<section class="height-with-header">
+						<blockquote class="centered" cite="https://www.forbes.com/sites/denisebrodey/2019/10/08/54-of-adults-living-with-a-disability-go-online-but-dominos-pizza-is-still-fighting-change/?sh=1db32d991de3">This is not about if we make our products and services available and accessible . This is about when.</blockquote>
+						<p><small>— Caroline Casey, founder of The Valuable 500</small></p>
+					</section>
+					<section class="height-with-header">
+						<blockquote class="centered" cite="https://www.forbes.com/sites/denisebrodey/2019/10/08/54-of-adults-living-with-a-disability-go-online-but-dominos-pizza-is-still-fighting-change/?sh=1db32d991de3">We are all living in a digital age. The opportunity to embrace it quickly will lead to business growth. And the risk to fighting it can be detrimental.</blockquote>
+						<p><small>— Caroline Casey, founder of The Valuable 500</small></p>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Beyonce</h4>
+								<p>In January 2019, Mary Conner filed a lawsuit against Parkwood Entertainment, Beyonce Knowles company, claiming <a target="_blank" href="beyonce.com">beyonce.com</a> was inaccessible to visually impaired users, not giving them access to products and services.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>A more recent case was Conner vs Beyonce. Conner, whi is visually impaired, claimed the website did not allow her access to products and services on beyonce.com</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<p>The suit claims <u>multiple WCAG guideline infractions</u>, including missing alternate text for imagery, inaccessible dropdown menus, and the lack of keyboard integration.</p>
+								<p>Conner seeks a court injunction that would require Parkwood Entertainment to make the site accessible based on ADA requirements, and is pursuing damages for those who have “been subject to unlawful discrimination”.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Conner claims the site navigation does not support keyboard navigation, the dropdown menus cannot be accessed via keyboard, and images are missing alt text.</p>
+							<p>Conner is seeking remediation of the site and damages.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>This case is still on going, an indicator of how <u>lengthy</u> these trials can become, which<strong> <u>contributes to cost , as well as, negative brand exposure</u></strong>.</p>
+							</div>
+						</div>
+            <aside class="notes">
+							<p>This case is still on-going, which is an example for how long these types of trials can last and the legal cost that adds up over time, as well, as dragging the brand down.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<p>There is no indication this legal action trend is slowing. In fact, it appears to be growing.</p>
+								<p>Here is a list of a few more:</p>
+								<ul>
+									<li><a target="_blank" href="https://www.upi.com/Top_News/US/2022/04/11/cvs-settles-doj-covid-portal-accessible-disabilities/1981649701729/">CVS settles with DOJ to make COVID-19 portal more accessible</a></li>
+									<li><a target="_blank" href="https://topclassactions.com/es/lawsuit-settlements/employment-labor/discrimination/boot-barn-class-action-claims-website-not-equally-accessible-for-blind-visually-impaired-individuals/">Boot Barn Class Action Claims Website Not Equally Accessible For Blind, Visually Impaired Individuals</a></li>
+								</ul>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>There are many more active lawsuits. I see them daily. There is no sign that these will stop.</p>
+              <p>CVS got smacked by the DOJ and Boot Barn got hit with a class action for an inaccessible site.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<ul>
+									<li><a target="_blank" href="https://topclassactions.com/lawsuit-settlements/employment-labor/discrimination/yankee-candle-class-action-alleges-website-design-denies-equal-access-to-blind-visually-impaired/">Yankee Candle Class Action Alleges Website Design Denies Equal Access To Blind, Visually Impaired</a></li>
+									<li><a target="_blank" href="https://napavalleyregister.com/news/local/napa-county-wineries-sued-over-website-accessibility-call-for-more-clear-compliance-terms/article_96884e78-b774-11ec-ba37-8720db492fc4.html">Napa County wineries sued over website accessibility call for more clear compliance terms</a></li>
+									<li><a target="_blank" href="https://www.boia.org/blog/ada-website-lawsuits-rise-under-biden-administration">ADA Website Lawsuits Rise Under Biden Administration</a></li>
+								</ul>
+							</div>
+						</div>
+            <aside class="notes">
+							<p>Yankee candle and Napa County wineries were hit last year as well.</p>
+              <p>Under the current presidential administation, there have been an increase in the number of lawsuits regarding the ADA.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>and the list goes on...</p>
+							</div>
+						</div>
+            <aside class="notes">
+							<p>And to paraphrase Smashmouth, "the lawsuits start comin' and they don't stop comin."</p>
+              <p>and I assure you...that will be the first, last and only time I reference the band Smashmouth.</p>
+              <p>Next lets talk about some of the compliance levels, where they originated and where they take us legally.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<h2>How are these judgements made?</h2>
+							</div>
+						</div>
+						<aside class="notes">
+							You probably hear things like ADA compliant, or 508 compliant, or WCAG. Lets discuss those for a bit and define what they are and how they are different.
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>The <strong>Americans with Disabilities Act of 1990 (ADA)</strong> was created to prohibit discrimination based on disability, as well as, provide reasonable accommodations to employees with disabilities, and imposes accessibility requirements on public accommodations. 
+							</div>
+						</div>
+						<aside class="notes">
+              <p>First here is the Americans with DIsabilities Act, which is probably the most well known.</p>
+							<p>When the ADA was enacted in 1990, the internet was still in its infancy really.</p>
+							<p>Therefore there is very little guidance on what is right and wrong, specifically regarding web standards. However, it was structured to change with time.</p>
+							<p>Due to the lack of guidance, the majority of the direction comes from case law. </p>
+							<p>DOJ steps in here with settlements that help define the regulations and compliance.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>In 1998 the US Congress amended the <strong>Rehabilitation Act</strong> to require Federal agencies to make their electronic and information technology accessible to people with disabilities.</p>
+								<p>This is what is referred to as 508 Compliance</p>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>Next we have Section 508.</p>
+							<p>The original 508 amendment proved to be ineffective due to the lack of enforcement measures, so in 1998 Congress amended the Rehabilitation Act to require federal agencies to make their digital assets accessible. This is what 508 Compliance means, if you've heard that term in passing. </p>
+							<p>In 2017, the Section 508 Refresh came into effect. This refresh aligned the web elements with the W3C's WCAG 2.0 AA criteria.</p>
+							<p>This pertains specifically to Federal agencies.</p>
+							<p>Evaluations are made using a Accessibility Conformance Report, or ACR, which is something we should complete at OneMain, even though we are not a federal agency.</p>
+							<p>The most common ACR is the Voluntary Product Accessibility Template, or VPAT.</p>
+							<p>VPATs are appearing in the private sector now.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>The 1950 <strong>Unruh Civil Rights Act</strong> prohibits any business in California from engaging in unlawful discrimination based on a person's sex, race, color, religion, ancestry, national origin, age, disability, medical condition, genetic information, marital status, sexual orientation, citizenship, primary language, or immigration status.</p>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>On a state level there is the Unruh Civil RIghts Act of California.</p>
+							<p>This is what was used to cite our Investor Relations site.</p>
+							<p>If you are a business practicing in California, you must give equal access to all people, regardless of sex, race, color, religion, etc. Ya know...how it should be.</p>
+							<p>Unlike, the ADA and 508 where the punitive damages are blurry, this act allows plaintiffs to claim damages. A minimum of $4000 plus attorney fees.</p>
+							<p>As a result of the damages claimed under Unruh Act, California accounts for 42% of all ADA litigation nationwide.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>Other countries:</p>
+								<p>In Canada, there is the 2005 Accessibility for Ontarians with Disabilities Act (AODA).</p>
+								<p>There is the European Accessibility Standard or EN 301 549EU EN 301 549.</p>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>There are similar laws and regulations in other countries as well.</p>
+							<p>In Canada, the Ontarians with Disabilities Act, or AODA defines how websites are built. New sites must be accessible when built and old sites have remediation guidelines. So rock on Canada!</p>
+							<p>The EN 301 549 is an accessibility standard that covers all ICT (Information and Communication Technology) in the European Union. This includes pretty much every digital product you can think of, cell phones, printers, ATMs, electronic documents, software, web content and more.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>In the U.S., these judgements are being handled by Circuit Courts.</p>
+								<p>There are disagreements across circuits as to how the law is applied.</p>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>The judgements made in cases brought forth from these laws and regulations are handled by circuit courts.</p>
+              <p>Because of this, there are often disagreements on the interpretation of the law.</p>
+							<p>For instance, some circuits claim the ADA ONLY applies to sites with a physical location, while others believe it covers all sites and apps.</p>
+              <p>YOu can imagine how much grey area this creates in developing and following standards, and why companies, like OneMain struggle with how to be accessible. The goal posts are often moving.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>In March, the Dept. of Justice put some clarity on the matter.</p>
+								<p><small>Kinda...</small></p>
+								<p>"The Americans with Disabilities Act (ADA) requires the accessibility of websites."</p>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>H O W E V E R....</p>
+							<p>In March of last year, the DOJ released an announcement along with a formal guidance statement.</p>
+              <p>Quote: "The Americans with Disabilities Act (ADA) requires the accessibility of websites."</p>
+							<p>Although this guidance does not serve as formal law, it does reaffirm the DOJ's longstanding position that the “ADA's requirements apply to all the goods, services, privileges, or activities offered by public accommodations, including those offered on the web.”</p>
+							<p>One major update is it focuses on Title III, which are businesses open to the public.</p>
+							<p>While the DOJ did not give specific regulations, because decisions are hard...it does prove the commitment of the DOJ to accessibility. So..I'll take what I can get.</p>
+							<p>It is possible regulations will be issued in the future.</p>
+							<p>The DOJ recommends taking action now and not wait for a ruling.</p>
+              <p>I believe there has been some movement on this recently too, maybe some soft deadlines that are coming up in Q1 of this year. We will have to wait and see, but personally, I would love for the DOJ to drop a rule book and a deadline for conformance for companies under Title III.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<h2 class="align-left">DOJ Recommendations:</h2>
+								<ul>
+									<li>Leadership Commitment</li>
+									<li>Manual and Automated audits</li>
+									<li>Conduct periodic audits</li>
+									<li>Adopt Remediation and Content Policies</li>
+									<li>Post an Accessibility Statement</li>
+								</ul>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>The DOJ recommendations, which you can find on the DOJ website at justice.gov, are as follows:</p>
+              <p>Leadership Commitment</p>
+              <p>Manual and Automated audits</p>
+              <p>Conduct periodic audits</p>
+              <p>Adopt Remediation and Content Policies</p>
+              <p>Post an Accessibility Statement</p>
+							<p>You may notice, luckily, we are currently working on most of these first set.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<h2>DOJ Recommendations (cont'd):</h2>
+								<ul>
+									<li>Up-skill developers and content creators</li>
+									<li>Test new content before releasing</li>
+									<li>Demand accessibility from vendors</li>
+									<li>Avoid overlays</li>
+									<li>Be aware of industry specific requirements</li>
+								</ul>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>But wait...there's more!</p>
+              <p>Up-skill developers and content creators</p>
+              <p>Test new content before releasing</p>
+              <p>Demand accessibility from vendors</p>
+              <p>Avoid overlays</p>
+              <p>Be aware of industry specific requirements</p>
+							<p>These are a bit tougher, BUT with a little support from everyone on this call, due diligence to always do it the right way, and work hard to push for change, we will be able to reach full compliance.</p>
+              <p>HOwever, without the aforementioned, without your help, we will never reach full compliance and continue to be behind the proverbial 8-ball.</p>
+						</aside>
+					</section>
+				</section>
+
+				<section>
+					<div class="title-slide height-100 flexbox align-vertical align-horizontal">
+						<h2 class="">What's the plan for OMF?</h2>
+					</div>
+					<aside class="notes">
+						<p>So whats our plan?</p>
+					</aside>
+				</section>
+				
+				<section>
+					<h3>Accessibility in <span class="highlight">the OMF Brand & Strategy</span></h3>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>OMF Mission</h4>
+								<p>The Brand Mission and Strategic Plan bullet points align well with an Accessibility Initiative.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>I've taken the OMF Mission and Strategic Plan bullet points and associated those with an Accessibility Initiative. There are some nice parallels.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>To improve the financial well-being of hard-working Americans.</h4>
+								<p>This means <u>everyone</u>.</p>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>To improve the financial well-being of hard-working Americans.</p>
+              <p>This means <u>everyone</u>.</p>
+							<p>Emphasis being on everyone</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Every relationship starts with a human connection.</h4>
+								<p>OMF should stand out from its competitors by committing to a strong accessibility compliance standard to further bolster that human connection.</p>
+                <p>First impressions are critical.</p>
+                <p>If a customer visits an OMF digital asset and has a <strong>positive experience</strong>, it is likely that user will <strong>spread that information</strong> to others.</p> 
+                <p>The same goes for a negative experience.</p>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>Every relationship starts with a human connection.</p>
+							<p>That human touch is important. OMF will appear much more human and empathetic by providing a strong accessibility compliance standard</p>
+              <p>First impressions are critical.</p>
+              <p>A positive experience is likely to lead to a repeat customer and that positive experience gets shared among others, leading to additional customers.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>OneMain believes you should <br>"Come as you are".</h4>
+								<p>This aligns well with the holistic accessibility concept of acceptance of all. We are dedicated to being a force for good for each individual.</p>
+							</div>
+							<aside class="notes">
+                <p>OneMain believes you should "Come as you are".</p>
+								<p>This one lines up nicely. We believe our customers should "Come as they are", no matter the differences. We are dedicated to being a force for good for each individual, no matter the differences.</p>
+							</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>A major engagement of OMF is to make lending accessible.</h4>
+								<p>While the general meaning of this is to make lending information transparent and easily accessed, it also translates well into assuring all information and actions of OneMain digital assets are accessible to everyone.</p>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>A major engagement of OMF is to make lending accessible.</p>
+							<p>Taking some liberties on this one, but the word is literally in the mission statement. We want to make lending accessible to everyone, no matter the context.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>The mission of Accessibility and Inclusion aligns perfectly with the Strategic plan, as well.</p>
+								<p><small>...with a little paraphrasing...</small></p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>And the Strategic Plan has some great parallels as well...with some crafty paraphrasing.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Focus on our customer experiences and expanding digital capabilities.</h4>
+								<p>A11y, at its core, is about improving the customer experience. With ever-improving technology in the market today, we can integrate the A11y initiative in all of our digital assets.</p>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>Focus on our customer experiences and expanding digital capabilities.</p>
+							<p>A11y is about improving the customer experience for everyone. There are some great tools out there now that we can integrate into our digital pipeline to improve that experience. I'll discuss some of those a little later.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Focus on analytics and data science, introducing more data-driven insights and models into distribution.</h4>
+								<p>An important factor in accessibility compliance is anticipating and planning feature releases. This assures you have researched the outcome before it reaches the consumer.</p> 
+							</div>
+						</div>
+						<aside class="notes">
+              <p>Focus on analytics and data science, introducing more data-driven insights and models into distribution.</p>
+							<p>We can use the UX research we are already doing to help inform us on our compliance level, things we are doing right, things we are doing wrong, all based on real actionable data.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>By using the metrics from the data science, OMF can release products with the piece of mind that all a11y related tasks have been checked and completed.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Then building our products based on that data, will assure we are releasing products in compliance and providing a good experience.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Mature our foundational capabilities, including working with technology to help increase the maturity, reliability and availability of our core systems.</h4>
+								<p>OMF can leverage the vast number of a11y options available to integrate into these core systems, maturing the products and company.</p>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>Mature our foundational capabilities, including working with technology to help increase the maturity, reliability and availability of our core systems.</p>
+							<p>As discussed, there are many tools out there now to help the organization with a11y. Folding those tools into our system will mature the product and company.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Improve our customer's well-being, ensuring our reputation as a responsible lender is known in the market, and continue our efforts to make OneMain a great place to work and grow for all team members.</h4>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>Improve our customer's well-being, ensuring our reputation as a responsible lender is known in the market, and continue our efforts to make OneMain a great place to work and grow for all team members.</p>
+							<p>----> Next Slide</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>Accessibility and Inclusion are about improving the lives and experiences of people. What a exceptional time to be part of the solution!</p>
+								<p>A11y should be a focus for all of the people of OMF, internally and externally.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>This is the perfect time to be part of the solution. Our goal should be improving the lives and experiences of our customers at OneMain, which will boost our reputation in the market.</p>
+							<p>We also need to assure we are looking at our internal systems as well. A11y is about taking care of employees as much as customers.</p>
+						</aside>
+					</section>
+				</section>
+
+				<section>
+					<div class="title-slide height-100 flexbox align-vertical align-horizontal">
+						<h2 class="">Where do we begin?</h2>
+					</div>
+					<aside class="notes">
+						<p>Where do we begin? I like to use this quote from Lewis Carroll</p>
+					</aside>
+				</section>
+
+				<section class="height-100">
+					<blockquote class="centered">Begin at the beginning, and go on till you come to the end: then stop.</blockquote>
+					<p>– Lewis Carroll</p>
+					<aside class="notes">
+            <p>Begin at the beginning, and go on till you come to the end: then stop.</p>
+						<p>---> Next Slide</p>
+					</aside>
+				</section>
+
+				<section>
+					<h3>Accessibility in <span class="highlight">User Testing</span></h3>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Accessibility begins at the research phase.</h4> 
+								<p>Planning a design with accessibility in mind <strong><u>at first</u></strong> assures all facets of a better, more inclusive design is enveloped in the entire design philosophy and not an afterthought.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>We start in the research phase, before pencil touches the paper for mockups, before high level workflows. We start by evaluating what we have, and where we want to go.</p>
+							<p>If we keep a11y in mind at first, we can assure it becomes part of our design philosophy and not an afterthought. </p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>Tests need to be created and distributed prior to the design phase to know what needs to be addressed.</p>
+								<p>Accessibility considerations should remain a common thread through the research process, into the design layout phase, and ending with all facets, from the <strong>overall structure to individual components</strong> having been considered and tested to meet accessibility requirements.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>We start with testing our current design to determine what works well and what needs attention.</p>
+							<p>If we are starting from scratch, we create tests that determine customer needs based on inference, not just what the customer says they want. You want to avoid a "faster horses" type of feedback.</p>
+							<p>A11y must remain a common thread, throughout each phase of the process, from research, to designing, to writing code. All have points where we need to consider how this impacts the accessibility of the product.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>Tests should also be administered <strong>following a release</strong> to confirm the issues found in the initial test have been resolved, as well as, establish any new issues that may have arisen with the updated layout and code.</p> 
+								<p>The practice of bookending user testing creates an <strong>end-to-end feedback loop</strong> which is <strong><u>constantly informing and adapting the application experience</u></strong>.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>It is imperative to book-end your testing phase. One at the beginning. One at the end. The post test allows you to confirm you have resolved the initial issues you set out to fix. It also checks to see if you have created any new issues with this change.</p>
+							<p>This end to end feedback loop is an important step, as it is constantly informing us of the user experience as it changes.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Resources:</h4>
+								<p>We can use our current <a target="_blank" href="https://www.usertesting.com/">User Testing application</a> to conduct the research needed to make fully accessible design decisions.</p>
+								<p><a target="_blank" href="https://knowbility.org/">Knowbility</a> offers services that find testers needed for accessibility testing.</p>
+								<p>Fable has an <a target="_blank" href="https://app.makeitfable.com/AUS">Accessible Usability Scale (AUS)</a> that pairs well with the System Usability Scale (SUS) currently used by the UX Research team. </p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>There are some outside resources here that people may find useful. If you would like me to send these, please let me know.</p>
+						</aside>
+					</section>
+				</section>
+
+				<section>
+					<div class="title-slide height-100 flexbox align-vertical align-horizontal">
+						<h2 class="">How do we execute our vision?</h2>
+					</div>
+					<aside class="notes">
+						<p>Executing a plan. This is the hard part.</p>
+					</aside>
+				</section>
+
+				<section>
+					<h3>Accessibility in <span class="highlight">Development & Automation</span></h3>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Writing fully accessible code, improves the product in many ways.</h4>
+								<ul>
+									<li>Usability</li>
+									<li>Compliance</li>
+									<li>Quality Assurance</li>
+									<li>SEO</li>
+								</ul>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Once we have thoroughly conducted our researched and designs have been made, we have to transpile that from design language to code language.</p>
+							<p>By writing accessible code, we improve Usability and SEO, assure compliance, and help with QA</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>All a developer needs to write fully accessible code is already built into the fabric of html.</h4>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>The great part about html is all you need to write compliant code is already built into the html spec.</p>
+							<p>You get it for free, you just have to be committed to use it</p>
+							<p>To all you frontend devs here, we can have a side rant at some point about how frameworks ripped apart some the great accessibility features built directly into the html spec. I accept all challenges to this, but you better come prepared with good facts.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Terminology</h4>
+								<p>When writing code, knowledge of <strong><u>major accessibility attributes is important</u></strong>.</p>
+								<p>Here is a selection of some of the more critical a11y attributes that developers need to incorporate in their development:</p>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>Knowledge of major accessibility attributes is critical.</p>
+							<p>Just like your traditional bag of tools, you should know what each tool does and when to use that tool.</p>
+							<p>Same for writing accessible code. Know your roles, attributes and sematic elements, and know when and how to use them.</p>
+              <p>Here is a sample set of the most common ones...</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>ARIA Roles & Attributes</h4>
+								<p>The ARIA-Role describes the role of an element in programs that can make use of it, such as screen readers or magnifiers. </p>
+								<p>ARIA Attributes define the current state of the page or page element</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Roles help the browser determine what an element can do. With the role defined, a browser can tell other apps or hardware how to interact with it in order to keep the experience consistent.</p>
+							<p>For example, tabs do not have a sematic html element, but are commonly used. Roles are there to tell the browser, this is a list of tabs, this is how they work.</p>
+							<p>Attributes define the state of an element, such as expanded, collapsed, checked, disabled, etc</p>
+							<p>Semantic html elements, defined in the HTML5 spec, already have defined roles and attributes, which is why they are so important.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>TabIndex</h4>
+								<p>The tabindex attribute indicates that its element can be focused, and where it participates in sequential keyboard navigation</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>TabIndex tells the browser this element is part of the tab order, that it can be focused, and where it sits in the order among the other tabbable elements.</p>
+							<p>This is important for keyboard navigation, assuring the user can traverse the page in a logical way.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Focus indicator</h4>
+								<p>The focus indicator is typically native to the browser and serves as a visual aid to which element is focused at the current moment.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>It has become common for the focus indicator to be removed. Mainly because the way the browser renders it is not great. Rather than fix it, devs remove it so it follows the design specs.</p>
+							<p>The Investor Relations site used to do this...until I got it fixed.</p>
+							<p>It is detrimental to remove it for keyboard users. Without the indication of where the current tab focus is on the page, the user has no idea where there they are.</p>
+							<p>Its a great example of not fully understanding what a11y features are designed to do.</p>
+							<p>The argument I always hear on this is, well. if they are using a keyboard to navigate, then they are blind, so they will have a screen reader which will announce the landmark.</p>
+							<p>While that single scenario is true, it certainly does not cover the many other possible scenarios. As we discussed earlier, there are many ways a user will interact with the site, whether permanent or situational</p>
+							<p>We cannot make broad, likely empty assumptions on the ways our users interact with the site.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Keyboard input binding</h4>
+								<p>It's important to bind user behavior to a keyboard, as well as, a mouse or touch.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Just like TabIndex and Focus, keyboard input binding is important for those using a keyboard for navigation and traversing a page.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Do we get anything for free?</h4>
+								<p>When a design gets moved into code, we can leverage some accessibility checks and tasks to plugins and automated scripts.</p> 
+								<p>We can integrate this effort at two points in the development workflow.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Do we get anything for Free?</p>
+							<p>Yes!</p>
+							<p>As stated earlier there are many tools and integrations at our disposal to check for accessibility issues in the development workflow.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Storybook</h4>
+								<p>When a component is added to Storybook, we can utilize the a11y add-on, which uses the Axe Accessibility Engine, to check accessibility requirements.</p>
+								<p>This will compartmentalize the component, allowing for focused testing on individual pieces before moving into the full application layout.</p> 
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Storybook is a package added to the codebase to allow the dev to work on components on the granular level.</p>
+							<p>There is a plugin that will tell the dev if the components throw any accessibility errors using the Axe Accessibility Engine. This means the dev can fix them before they ever get close to a release.</p>
+							<p>It also means we do not have to wait for the code to be pushed up to an environment to test. Its done on the code level, compartmentalizing the component, like a button, accordion, tabs, etc.</p>
+              <p>Its a lot easier to fix and scale issues on this level, because it doesn't feel so insurmountable.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Storybook</h4>
+								<p>An added bonus, the plugin can emulate color blindness, which adds another layer of assurance that what the developers are building will pass tests in the production environment.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>There is also a color-blind feature that will emulate all storybook components in the different types of color-blindness. </p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Build Scripts & Unit Testing</h4>
+								<p>NPM and Unit Testing scripts , such as pa11y (Pally), ngARIA, accessibility-checker, etc. will act as the third layer of compliance checking.</p>
+								<p>These automated tests will check components and urls and report back any offending accessibility issues.</p> 
+							</div>
+						</div>
+						<aside class="notes">
+							<p>We can also introduce checks during the build and deployment phase.</p>
+							<p>Once a dev is done with a piece of code, and are ready to push it up to the repo, we can double check the work and flag it for issues. </p>
+							<p>NPM packages such as Pa11y, a11y-checker, and others can help with this.</p>
+							<p>I am currently testing these now and how they integrate into our CI/CD pipeline</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<p>These scripts use the WCAG specification to determine flaws in the code. If the number of issues breaks the established threshold of tolerance, the build will fail, forcing the developer to resolve issues before committing any code.</p>
+								<p>This assures <strong>no code is ever committed</strong> that has not gone through a <strong><u>proper technical check of accessibility</u></strong>.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>These scripts are using the WCAG spec to flag issues. We can even add a tolerance threshold, which would fail a build if a specified number or type of error is found.</p>
+							<p>This helps assure <strong>no</strong> inaccessible components get pushed in to the repository and all code has gone  <strong><u>proper technical check of accessibility</u></strong>.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Resources:</h4>
+								<ul>
+									<li>Storybook: <a target="_blank" href="https://storybook.js.org/addons/@storybook/addon-a11y/">Accessibility Checker</a>, <a target="_blank" href="https://storybook.js.org/addons/storybook-figma">Figma Integration</a></li>
+									<li><a target="_blank" href="https://material.angular.io/cdk/a11y/overview">Angular A11Y Module</a></li>
+									<li><a target="_blank" href="https://material.angular.io/cdk/a11y/overview#liveannouncer">LiveAnnouncer</a></li>  
+									<li><a target="_blank" href="https://docs.angularjs.org/api/ngAria">ngAria</a></li>  
+									<li><a target="_blank" href="https://github.com/pa11y/pa11y">Pa11y</a></li>  
+								</ul> 
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Here are some resources for dev tools that may prove useful.</p>
+							<p>I have a working PoC of Pa11y right now in our repo, but will require significant help from those who work in that area to implement it to scale on the app.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Resources:</h4>
+								<ul>
+									<li><a target="_blank" href="https://www.npmjs.com/package/eslint-plugin-jsx-a11y">eslint-plugin-jsx-a11y</a></li>  
+									<li><a target="_blank" href="https://www.npmjs.com/package/accessibility-checker?activeTab=readme">accessibility-checker</a></li>  
+									<li><a target="_blank" href="https://github.com/dequelabs/axe-core">axe-core</a></li>  
+									<li><a target="_blank" href="https://marcysutton.github.io/a11y-testing-with-angular/#/">Directive-Specific Unit Testing</a></li> 
+								</ul> 
+							</div>
+						</div>
+            <aside class="notes">
+							<p>and here are more resources for anyone who wants to dig into this really excited part of web development and deployment.</p>
+						</aside>
+					</section>
+				</section>
+
+				<section>
+					<div class="title-slide height-100 flexbox align-vertical align-horizontal">
+						<h2 class="">How do we check our work?</h2>
+					</div>
+					<aside class="notes">
+						<p>How do we check what we've done and know it's done properly?</p>
+					</aside>
+				</section>
+
+				<section>
+					<h3>Accessibility in <span class="highlight">Testing Environments</span></h3>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>The Final Mile</h4>
+								<p>The final bookend to a11y assurances is with automated technical checks and final user testing in a staging environment, prior to a production release.</p>
+								<p>By retesting the work, it creates a <strong><u>feedback loop which confirms successful changes and remediates regressions</u></strong>.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>As stated at the beginning of this section, the feedback loop of follow up testing is critical.</p>
+							<p>We must retest using manual and automated tests on a staging environment to assure our changes created a positive experience and did not introduce regressions.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Resources:</h4>
+								<p><a target="_blank" href="https://accessibe.com/?gclid=CjwKCAjwjZmTBhB4EiwAynRmDyV_v1aS3zxM0eoOK1UL6zFsTZs9DMsCr8cmuWBGUj6lFc0VppukMBoCrQgQAvD_BwE">AccessiBe</a></p>
+								<p><a target="_blank" href="https://www.evinced.com/">Evinced</a></p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Here are some resources for environmental testing.</p>
+							<p>These services help test the code in the browser and flag any issues prior to production release.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>What about a11y overlay services?</h4>
+								<p>A common misconception is implementing an accessibility overlay or widget will curtail any litigation. This happens to have the adverse effect.</p>
+								<p><small>Source: <a target="_blank" href="https://blog.usablenet.com/2021-lawsuit-report-trends-and-findings">UsableNet</a></small></p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>In the risk section, one of the DOJ recommendations was to avoid overlays</p>
+							<p>For anyone not familiar, overlays are basically browser plugins you add to your site. They attempt to read your html and "fix" any issues on the page.</p>
+							<p>Some businesses believe by simply adding the overlay, it would stop any litigation</p>
+							<p>HOwever, that has proven to have the opposite effect</p>
+							<p>To quote Useable.net ---> Next page</p>
+						</aside>
+					</section>
+					<section class="height-with-header">
+						<blockquote class="centered" cite="https://blog.usablenet.com/2021-lawsuit-report-trends-and-findings">Many lawsuits in 2021 list widgets and overlay features as a barrier to equal access in addition to other inaccessible aspects of the website. This means these approaches give plaintiffs more claims to add to a lawsuit, not less.</blockquote>
+						<aside class="notes">
+              <p>Read quote</p>
+							<p>So the thing that was supposed to help the user, ended up being a barrier itself, and causing more issues, giving the case more firepower.</p>
+              <p>Just like when your uncle told you you could make 4k a month selling tupperware, which turned out to be a multi level marketing scheme, if it sounds too good to be true, it is.</p>
+						</aside>
+					</section>
+				</section>
+
+				<section>
+					<div class="title-slide height-100 flexbox align-vertical align-horizontal">
+						<h2 class="">Do pdf's and images matter?</h2>
+					</div>
+					<aside class="notes">
+						<p>Do pdf's and images matter?</p>
+					</aside>
+				</section>
+				
+				<section>
+					<div class="height-100 flexbox align-horizontal align-vertical padded small font-size-large">
+						<div>
+							<img src="images/yes.gif" alt="Woman stating YES! emphatically">
+						</div>
+					</div>
+					<aside class="notes">
+						<p>Yes!</p>
+						<p>It's easy to forget about other assets like images and pdf's, but they are just as important</p>
+					</aside>
+				</section>
+
+				<section>
+					<h3>Accessibility in <span class="highlight">Asset Management</span></h3>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Files need a11y checks too.</h4>
+								<p>Another layer of protection needs to be implemented on assets uploaded to sites and applications.</p>
+								<p>Because assets, such as images and pdf's are not constructed by application code, they will need to be checked individually when uploaded.</p>
+								<p>Ideally, we would do this using an asset management system, which would assure all images have alt text and pdf's are passing accessible guidelines.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Files that we upload into our system then distribute must be checked as well.</p>
+							<p>There are some hurdles we will hit here, as some of our systems are not in a good place to implement checks when generated.</p>
+							<p>We are working on possible solutions for that</p>
+							<p>Ideally, we would bring on a data asset management system or DAM</p>
+							<p>These would help isolate all singular digital assets into one place, and allow for checks to be done there, whether on upload or after.</p>
+              <p>I spoke with some people in marketing about this and it seemed we were maybe making some headway there, but not sure what the status is on it now.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Resources:</h4>
+								<h5>Digital Asset Management systems</h5>
+								<ul>
+									<li><a target="_blank" href="https://cloudinary.com/">Cloudinary</a></li>
+									<li><a target="_blank" href="https://www.tandemvault.com/">TandemVault</a></li>
+								</ul>
+								<h5>PDF Checker</h5>
+								<ul>
+									<li><a target="_blank" href="https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html">Adobe Acrobat Pro</a></li>
+									<li><a target="_blank" href="https://equidox.co/">Equidox</a></li>
+									<li><a target="_blank" href="https://www.npmjs.com/package/wcag-pdf">Node WCAG</a></li>
+								</ul>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>There are a lot of options out there for DAMs and PDF checkers.</p>
+							<p>We will just need to find what works us</p>
+							<p>Next, lets establish a business case by talking about some other company success stories, with one in particular.</p>
+						</aside>
+					</section>
+				</section>
+
+        <section>
+					<div class="title-slide height-100 flexbox align-vertical align-horizontal">
+						<h2 class="">Success Stories</h2>
+					</div>
+					<aside class="notes">
+						<p>But before we do that, let's look at companies who implemented an accessibility strategy and made a difference</p>
+					</aside>
+				</section>
+
+        <section>
+					<h3>Accessibility <span class="highlight">Success Stories</span></h3>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Some basic tests</h4>
+								<p>In May 2022, <a target="_blank" href="https://www.tooltester.com/en/blog/accessible-websites/">Tooltester</a> ran some automated WCAG tests on 200 of the world's most popular websites to generate a list of the best and worst performers.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Tooltester.com ran an audit on 200 of the most popular websites in May 2022 and created a list of the good, bad, & the ugly. Let's take a look at the good first.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>The Good</h4>
+                <table class="" style="font-size: 2rem;">
+                    <tbody>
+                    <tr>
+                    <th><strong>Site</strong></th>
+                    <th><strong>Total site assets</strong></th>
+                    <th><strong>Accessibility errors</strong></th>
+                    <th><strong>Accessibility warnings</strong></th>
+                    <th><strong>Percentage of site inaccessible</strong></th>
+                    </tr>
+                    <tr>
+                    <td data-title="Site">Nih.Gov</td>
+                    <td style="text-align: center;" data-title="Total site assets">555</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">1</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">76</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">0.18%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site">Cdc.gov</td>
+                    <td style="text-align: center;" data-title="Total site assets">543</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">1</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">59</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">0.18%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site">Gov.uk</td>
+                    <td style="text-align: center;" data-title="Total site assets">492</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">1</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">14</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">0.20%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site"><span class="highlight">Linkedin</span></td>
+                    <td style="text-align: center;" data-title="Total site assets">295</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">1</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">19</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">0.34%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site"><span class="highlight">H&amp;M</span></td>
+                    <td style="text-align: center;" data-title="Total site assets">794</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">3</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">160</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">0.38%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site">PayPal</td>
+                    <td style="text-align: center;" data-title="Total site assets">235</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">1</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">30</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">0.43%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site">Mayoclinic</td>
+                    <td style="text-align: center;" data-title="Total site assets">750</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">4</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">61</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">0.53%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site">UPS</td>
+                    <td style="text-align: center;" data-title="Total site assets">607</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">4</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">56</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">0.66%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site"><span class="highlight">CapitalOne</span></td>
+                    <td style="text-align: center;" data-title="Total site assets">448</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">3</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">18</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">0.67%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site">Amazon</td>
+                    <td style="text-align: center;" data-title="Total site assets">2077</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">15</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">187</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">0.72%</td>
+                    </tr>
+                    </tbody>
+                </table>
+						</div>
+						<aside class="notes">
+							<p>It's not too surprising to see the .gov and .uk sites at the top considering US Section 508 regulations and UK Accessibility Regulations 2018.</p> 
+              <p>However, it's spectacular to see sites like LinkedIn, H&M, and Capital One leading by example in their respective markets.</p>
+              <p>And Amazon is a wonderful example of "Well if they can do it.", considering the sheer volume of assets in their application.</p>
+              <p>Next let's look at the bad actors.</p>
+						</aside>
+					</section>
+
+          <section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>The Bad</h4>
+                <table class="" style="font-size: 2rem;">
+                    <tbody>
+                    <tr>
+                    <th><strong>Site</strong></th>
+                    <th><strong>Total site assets</strong></th>
+                    <th><strong>Accessibility errors</strong></th>
+                    <th><strong>Accessibility warnings</strong></th>
+                    <th><strong>Percentage of site inaccessible</strong></th>
+                    </tr>
+                    <tr>
+                    <td data-title="Site">ASOS</td>
+                    <td style="text-align: center;" data-title="Total site assets">276</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">59</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">18</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">21.38%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site"><span class="highlight">Instagram</span></td>
+                    <td style="text-align: center;" data-title="Total site assets">121</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">25</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">7</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">20.66%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site">Telegram</td>
+                    <td style="text-align: center;" data-title="Total site assets">276</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">56</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">24</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">20.29%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site">Smythstoys</td>
+                    <td style="text-align: center;" data-title="Total site assets">617</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">116</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">119</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">18.80%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site">Costco</td>
+                    <td style="text-align: center;" data-title="Total site assets">1177</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">218</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">63</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">18.52%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site"><span class="highlight">Quora</span></td>
+                    <td style="text-align: center;" data-title="Total site assets">127</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">23</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">15</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">18.11%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site">Genius</td>
+                    <td style="text-align: center;" data-title="Total site assets">812</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">144</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">65</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">17.73%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site"><span class="highlight">Mail Yahoo</span></td>
+                    <td style="text-align: center;" data-title="Total site assets">67</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">11</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">3</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">16.42%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site"><span class="highlight">Facebook</span></td>
+                    <td style="text-align: center;" data-title="Total site assets">254</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">41</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">52</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">16.14%</td>
+                    </tr>
+                    <tr>
+                    <td data-title="Site">Shein</td>
+                    <td style="text-align: center;" data-title="Total site assets">1656</td>
+                    <td style="text-align: center;" data-title="Accessibility errors">267</td>
+                    <td style="text-align: center;" data-title="Accessibility warnings">115</td>
+                    <td style="text-align: center;" data-title="Percentage of site inaccessible">16.12%</td>
+                    </tr>
+                    </tbody>
+                </table>
+						</div>
+						<aside class="notes">
+							<p>Right off, we see some big names here, like Instagram and Facebook. Although not really surprising coming from the team that created React. (I will take any angry FE dev comments at the end please)</p>
+              <p>Sad to see sites like Quora, where users go to seek out information, and Yahoo Mail, meaning some users cannot check their mail which is such a common task these days. Imagine not being able to easily check your email in 2023.</p>
+              <p>You can also see, over half of these sites have less than 300 site assets, so you can't lean on the excuse that the app is "too big". It really comes down to a company prioritizing by leadership and executing across all teams.</p>
+						</aside>
+					</section>
+
+          <section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>The Ugly</h4>
+                  <div class="centered">
+                      <a class target="_blank" href="https://yvettesbridalformal.p1r8.net/">
+                        <figure>
+                            <img width="100%" src="images/yvette.png" alt="Yvette's awful website example"> 
+                            <figcaption>Yvette's Bridal</figcaption>
+                        </figure>
+                      </a>
+                  </div>
+              </div>
+						</div>
+						<aside class="notes">
+              <p>Then...there is Yvette.</p>
+              <p>This is a real site. You can visit it right now.</p>
+							<p>Yvette's Bridal is on another level. My favorite part to hate about this website is that on some browsers, it downloads a sound file each time to load the page.</p>
+              <p>Next, lets talk about a company that embraced implementing accessibility strategies, making it part of its core principles.</p>
+						</aside>
+					</section>
+
+          <section>
+              <div class="height-with-header flexbox padded small font-size-large">
+                  <div class="centered">
+                      <img width="50%" src="images/microsoft.png" alt="Microsoft Logo">
+                      <h5 style="text-align:center">Microsoft</h5>
+                  </div>
+              </div>
+              <aside class="notes">
+                  <p>Microsoft.</p>
+                  <p>Bet ya didn't see that coming.</p>
+                  <p>Microsoft has become an accessibility leader by making it an essential priority in its business goals.</p>
+                  <p>I think Microsoft took a great approach by adopting the WHO's definition of a disability.</p>
+              </aside>
+          </section>
+                    
+          <section>
+              <div class="height-100">
+                <blockquote class="centered">Disability is not just a health problem. It is a complex phenomenon, reflecting the interaction between features of a person's body and features of the society in which he or she lives.</blockquote>
+              </div>
+              <aside class="notes">
+                <p>MS put out a statement which read: Read Quote</p>
+                <p>That. is. a. phenomenal. quote.</p>
+                <p>MS realized an accessibility initiative would be a large task, with many complex machinations. They succeeded by working to understand the problems of its users, not from a linear vector, ie problem to solution vector, but from holistic, human scenarios. Not treating disability like a problem to solve, but making all interactions, from permanent to situational, usable for everyone. Those interactions are not just hardware and software interactions, but personal human interactions in the company and with its consumers.</p>
+                <p>This is done this with much more than just lip service. It's easy for companies like MS or OneMain for that matter, to <u>claim</u> it cares about accessibility, but that declaration is just vaporware if there is no action.</p>
+                <p>Those words are worthless without execution.</p>
+                <p>Microsoft has delivered on it's promise, delivering accessible hardware and software, as well as making all of it's employees ambassadors to the cause.</p>
+                <p>Some examples include:</p>
+              </aside>
+          </section>
+                    
+          <section>
+            <div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>XBOX Adaptive Controller</h4>
+                <div class="flexbox">
+                  <p style="flex: 1 1 50%;"><img src="images/microsoft-adaptive-controller.jpg" alt="Microsoft Adaptive Controller"></p>
+                  <div style="flex: 1 1 50%;" class="padded small">
+                    <p>The Apaptive Controller can connect to a variety of external switches, buttons, mounts, and joysticks to  customize your Xbox experience.
+                    </p>
+                    <small><a href="https://www.microsoft.com/en-us/d/xbox-adaptive-controller/8nsdbhz1n3d8">Source</a></small>
+                  </div>
+                </div>
+                <aside class="notes">
+                  <p>The Xbox Adaptive Controller</p>
+                  <p>which acts as a hub for numerous input devices, like buttons and switches, giving users with limited mobility the ability to customize their gaming experience.</p>
+                </aside>
+							</div>
+						</div>  
+          </section>
+
+          <section>
+            <div class="height-with-header flexbox padded small">
+							<div>
+                <blockquote class="centered">Most products are built to work the same for everyone. The Adaptive Controller is meant to work differently for everyone.</blockquote>
+                <aside class="notes">
+                  <p>I liked MS's take on how to build an accessible controller: Read Quote</p>
+                  <p>Another focus was on packaging -> NEXT SLIDE </p>
+                </aside>
+              </div>
+            </div>
+          </section>
+                    
+          <section>
+            <div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Intelligent and mindful packaging</h4>
+                <div class="flexbox">
+                  <p style="flex: 1 1 50%;"><img src="images/mindful-packaging.jpg" alt="Well designed packaging for the Adaptive Controller"></p>
+                  <div style="flex: 1 1 50%;" class="padded small">
+                    <p>Microsoft's clever box packaging allows someone to open the package without the need for scissors or hyper specific motor function.</p>
+                    <small><a href="https://news.microsoft.com/features/how-gamers-with-disabilities-helped-design-the-new-xbox-adaptive-controllers-elegantly-accessible-packaging/">Source</a></small>
+
+                  </div>
+                  </p>
+                </div>
+                <aside class="notes">
+                  <p>I liked MS's commitment here to go beyond the product itself and into the meta as well, thinking about the packaging for the recipient. </p>
+                  <p>The packaging was designed without cumbersome twist ties, or vacuum sealed pressure plastic requiring a blowtorch to remove.</p>
+                  <p>It was just that little extra touch that only comes when people are aligned for the right reasons, to improve the lives of its customers and not focused solely on profit.</p>
+                </aside>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Application Software Integrations</h4>
+                <div class="flexbox">
+                  <p style="flex: 1 1 50%;">
+                    <img src="images/ms-software-integration.jpg" alt="A woman using a assistive hearing device with her laptop">
+                  </p>
+                  <div style="flex: 1 1 50%;" class="padded small">
+                    <p>Microsoft 365 continues to grow its rich accessibility feature list in it's software line, offering fully compatible integrations with assistive tech, real-time subtitles, and speech-to-text dictation.</p>
+                    <small><a href="https://www.microsoft.com/en-us/accessibility/microsoft-365?activetab=pivot_1:primaryr2">Source</a></small>
+                  </div>
+                </div>
+                <aside class="notes">
+                  <p>MS continues to build on it's inclusion of native accessibility features inside its software suite like 365, as well as, assuring compatibility from third party vendors like screen readers, subtitles, and voice to text.</p>
+                </aside>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="height-with-header flexbox padded small font-size-large">
+							<div>
+                <h4>Disability Answer Desk</h4>
+                <div class="flexbox">
+                  <p style="flex: 1 1 50%;" class="padded small">
+                    <img src="images/disability-answer-desk.jpg" alt="A woman sitting at a desk in front of a laptop">
+                  </p>
+                  <div style="flex: 1 1 50%;">
+                    <p>The desk is a hub for customers with disabilities to get support and provide feedback for all Microsoft products.</p>
+                    <small><a href="https://www.microsoft.com/en-us/accessibility/disability-answer-desk?activetab=contact-pivot%3aprimaryr9">Source</a></small>
+                    
+                  </div>
+                </div>
+                <aside class="notes">
+                  <p>The Disability Answer Desk has played a critical role in MS's accessibility strategy. </p>
+                  <p>The goal of the desk is to solve any support related issues and questions, but also provide critical feedback to the product and marketing team, assuring their goals are in line with user needs.</p>
+                  <p>It serves as a great "Keep Doing" | "Stop Doing" test throughout the product lifecycle.</p>
+                </aside>
+              </div>
+            </div>
+          </section>
+          
+          <section>
+            <div class="height-with-header flexbox padded small font-size-large">
+							<div>
+                <h4>Accessibility Insights Tool</h4>
+                <div class="flexbox">
+                  <p style="flex: 1 1 25%;" class="padded small">
+                    <img src="images/accessibilityinsights.png" alt="Accessibility Insights Logo">
+                  </p>
+                  <div style="flex: 1 1 75%;" class="padded small">
+                    <p>This started as an internal tool, which Microsoft then released as open source. The tool is now available as an extension in Microsoft Edge and Chrome, letting users perform a “fast pass scan” that finds many accessibility issues in seconds to help developers quickly determine what to fix.</p>
+                    <small><a href="https://accessibilityinsights.io/">Source</a></small>
+                  </div>
+                </div>
+                <aside class="notes">
+                  <p>The Accessibility Insights Tool was created initially as an internal tool for checking a sites accessibility. Microsoft decided to release it as open source and is now available as an Edge or Chrome extension, allowing users to quickly scan a site to find accessibility issues.</p>
+                  <p>MS also integrated the Insights tool into it's Office Suite, so anyone can check that their document has appropriate color contrast, or if an email is compatible with a screen reader.</p>
+                </aside>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="height-with-header flexbox padded small font-size-large">
+							<div>
+                <h4>Spokepeople</h4>
+                <div class="flexbox">
+                  <p style="flex: 1 1 50%;" class="padded small">
+                    <img src="images/dona-sarkar.jpg" alt="Dona Sarker, Head of the Advocacy for Windows Power Platform, sitting at a table">
+                  </p>
+                  <div style="flex: 1 1 50%;">
+                    <p>Dona Sarker, Head of the Advocacy for Windows Power Platform, works as an advocate for accessibility throughout the company.</p>
+                    <small>
+                      <a href="https://news.microsoft.com/features/i-have-dyslexia-chief-engineer-spoke-up-help-others-learning-disabilities/">Source</a>
+                    </small>
+                    
+                  </div>
+                </div>
+                <aside class="notes">
+                  <p>MS also gave voices to accessibility advocates like Dona Sarker</p>
+                  <p>Sarker has dyslexia and has been very open about how technology creates specific barriers for her, such as complex charts. </p>
+                  <p>She initially expressed her experience internally to the MS team, and garnered many positive responses of fellow co workers, or co worker families that have the same struggles. She has since taken that experience to the general public, to raise awareness for the improvement of products and services for those with disabilities.</p>
+                  
+                  <p>Microsoft, through the above examples, is making an impact in the lives of it's customers, but they are not alone. Many companies are taking up the mantle to embrace diversity and work towards a world that includes everyone in an equitable experience.</p>
+
+                  <p>It is <strong>imperative</strong> that companies prioritize accessibility in all its systems, to be a force for good. I've heard the excuses, "We will do it, but we can't do it right now", or "We all have the best intentions...but...". We must get past these pitfalls, these coincidental circumstances. We must commit to answer the hard questions, tackle the big problems, bring on the responsibility that today is the day we change.</p>
+                  <p>Microsoft did.</p>
+                  <p>Steve Petitpas, Microsoft general manager for Website Management and Marketing Division Accessibility states:</p>
+                </aside>
+              </div>
+            </div>
+              
+          </section>
+
+          <section class="height-100">
+              <blockquote class="centered">We have a responsibility and an opportunity to build accessibility into everything we do. It helps us empower all people to achieve more, including people with disabilities. </blockquote>
+              <aside class="notes">
+                  <p>Read Quote</p>
+                  <p>And when asked if there is a business case for accessibility, he stated</p>
+              </aside>
+          </section>
+
+          <section class="height-100">
+              <blockquote class="centered">We absolutely believe there's a business case for accessibility. It starts with the billion people in the world that have some sort of a disability, and wanting to be able to tap into the power of that part of the workforce.</blockquote>
+              <aside class="notes">
+                  <p>Read Quote</p>
+                  <p>Next Slide</p>
+              </aside>
+          </section>
+          
+          <section class="height-100">
+              <blockquote class="centered">And then the business case extends to just about everyone because, time after time, it's been shown that something that gets done for accessibility winds up creating a more usable experience for far more people.
+              </blockquote>
+              <aside class="notes">
+                  <p>Read Quote</p>
+              </aside>
+          </section>
+
+          <section>
+            <div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+                <p>Research from Accenture, titled “The Disability Inclusion Advantage,” found that the 45 companies it identified as leaders in areas specific to disability employment and inclusion had:</p> 
+                <ul>
+                  <li>28% higher revenue</li>
+                  <li>2x net income</li>
+                  <li>30% higher economic profit margins</li>
+                </ul>
+                <p>The analysis also revealed that U.S. GDP could get a boost of up to $25 billion if more persons with disabilities joined the labor force.</p>
+                <small><a href="https://www.accenture.com/us-en/about/inclusion-diversity/persons-with-disabilities">Source</a></small>
+              </div>
+            </div>
+            <aside class="notes">
+              <p>And it goes beyond servicing customers. It's also important to employ individuals with disabilities.</p>
+              <p>A study from Accenture recently identified 45 companies that are leading in disability employment and inclusion have:</p>
+              <p>28% higher revenue</p>
+              <p>2x net income</p>
+              <p>30% higher economic profit margins</p>
+              <p>Bringing more people with disabilities into the labor force could boost the GDP up to 25 Billion.</p>
+              <p>A final quote from Petitpas here:</p>
+            </aside>
+          </section>
+          
+          <section>
+            <div class="height-with-header flexbox padded small">
+							<div>
+                <blockquote class="centered">There are huge opportunities for making workforces more inclusive through accessibility, and technology plays an important role. Companies that embrace best practices for employees, supporting people with disabilities, outperform their peers.
+                </blockquote>
+              </div>
+            </div>
+            <aside class="notes">
+              <p><code>>> Read quote</code></p>
+              <p><code>>> Next Slide</code></p>
+            </aside>
+          </section>
+
+          <section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Resources:</h4>
+								<ul>
+									<li>
+                    <a href="https://blog.adobe.com/en/publish/2020/04/02/the-business-case-for-accessibility-how-microsoft-is-empowering">The Business Case for Microsoft</a>
+                  </li>  
+									<li>
+                    <a href="https://www.accenture.com/us-en/about/inclusion-diversity/persons-with-disabilities">The Disability Inclusion Advantage</a>
+                  </li>  
+								</ul> 
+							</div>
+              <aside class="notes">
+                <p>I have resources here as well, of anyone wants to dig in further.</p>
+                <p>As you can see with Microsoft, the business case for an accessibility initiative is a clear and valuable one. It comes down to the business making it a priority. </p>
+                <p>So far, we have discussed a lot of very technical points on accessibility and established a business case. I would like to take it back to the beginning now, and talk more about the how and why.</p>
+              </aside>
+						</div>
+					</section>
+
+				</section>
+
+				<section>
+					<div class="title-slide height-100 flexbox align-vertical align-horizontal">
+						<h2 class="">Would an analogy help?</h2>
+					</div>
+					<aside class="notes">
+						<p>Lets start with an analogy on how.</p>
+					</aside>
+				</section>
+
+				<section>
+					<div class="height-with-header flexbox padded small font-size-large">
+						<div class="flexbox">
+							<p style="flex: 1 1 40%;" class="flexbox align-vertical"><img src="images/muffin.jpeg" alt="Ancient Aliens Meme Guy channeling a blueberry muffin"></p>
+              <div style="flex: 1 1 60%;" class="flexbox align-vertical padded small" >
+                <div>
+                  <p>What makes a blueberry muffin is not adding blueberries to an existing muffin.</p>
+                  <p>It is actually baking a blueberry muffin from the beginning.</p>
+                  <p>Making a product accessible is <strong><u>not</u></strong> adding a few roles and ARIA labels <strong><u>after</u></strong> it's built, but it is actually having accessibility in mind <strong><u>from the very start</u></strong>.</p>
+                </div>
+              </div>
+						</div>
+					</div>
+					<aside class="notes">
+						<p>Philosophically speaking, what IS a blueberry muffin?</p>
+            <p>What makes a blueberry muffin is not baking a muffin then tacking on blueberries to said muffin.</p>
+						<p>Thats not a blueberry muffin, thats a muffin with blueberries</p>
+						<p>It is all about baking a blueberry muffin from the beginning.</p>
+						<p>Same goes for writing, designing, and coding for accessibility. You have to start with it in mind. Not adding roles and labels and overlays after it's built, but making that part of every decision you make through the process</p>
+					</aside>
+				</section>
+
+				<section>
+					<div class="title-slide height-100 flexbox align-vertical align-horizontal">
+						<h2 class="">Would you prefer a proverb?</h2>
+					</div>
+					<aside class="notes">
+						<p>Would you prefer a proverb?</p>
+					</aside>
+				</section>
+
+				<section class="height-100">
+					<blockquote class="centered">The best time to plant a tree was 20 years ago. The second best time is now.</blockquote>
+					<aside class="notes">
+						<p>The best time to plant a tree was 20 years ago. The second best time is now.</p>
+            <p>Like Mark Whatney from the Martian said, you just "Begin". You don't wait on a signal or time. You just "Begin".</p>
+            <p>Don't wait on someone to tell you to. Dont wait on permission. BEGIN.</p>
+            <p>Its often overwhelming start something as big as an accessibility initiative. We will Begin with one change, then another, then another. Like Rocky said, one inch at a time, one step at a time, one punch at a time.</p>
+            <p>Or to quote Amelia Earhart:</p>
+					</aside>
+				</section>
+
+        <section class="height-100">
+					<blockquote class="centered" style="width: 970px;">The most difficult thing is the decision to act, the rest is merely tenacity. The fears are paper tigers. You can do anything you decide to do. You can act to change and control your life; and the procedure, the process is its own reward.</blockquote>
+					<aside class="notes">
+						<p>Read Quote.</p>
+            <p>Many think the hardest part is the work. That is incorrect. It's the decision to START the work, to ACT. The rewards begin as soon as you make the decision to act.</p>
+            <p>And for you angsty types...</p>
+					</aside>
+				</section>
+				
+				<section>
+					<div class="title-slide height-100 flexbox align-vertical align-horizontal">
+						<h2 class="">What about some lyrics?</h2>
+					</div>
+					<aside class="notes">
+						<p>some song lyrics?</p>
+					</aside>
+				</section>
+
+				<section class="height-100">
+					<blockquote class="centered" style="width: 970px;">It has to start someplace.<br>It has to start sometime.<br>What better place than here?<br>What better time than now?</blockquote>
+					<aside class="notes">
+						<p>It has to start someplace.<br>It has to start sometime.<br>What better place than here?<br>What better time than now?</p>
+            <p>Timeless words of Rage Against the Machine</p>
+					</aside>
+				</section>
+				
+				<section>
+					<h3>Conclusion</h3>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<h4>Accessibility isn't a burden.<br>it's an investment</h4>
+								<p>High cost and lack of funding were the most common answers given when companies were asked why they were not implementing accessibility strategies, based on a 2016 Forrester Research Economic Impact Study.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>So to wrap it all up, taking into account all the information provided, its easy to see Accessibility isn't a burden. It's an investment</p>
+							<p>When businesses were asked why they were not implementing a a11y strategy, they claimed it was due to high cost and lack of funding. Money basically</p>
+						</aside>
+					</section>
+
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>It's true that building accessibility into your business's processes will require time and effort.</p> 
+								<p>However, contrary to popular misconception, it's not a profit-depleting mess of bureaucratic red tape.</p>
+								<p>By improving user experiences and expanding your audience, accessibility provides a fast and dependable return on investment.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>While it is true implementing an a11y strategy will take time and effort, which will cost money</p>
+							<p>It is not the profit depleting, red-tape mess some make it out to be </p>
+							<p>Statistics prove improving the user experience and expanding your customer base is a fast and dependable Return on investment</p>
+						</aside>
+					</section>
+
+					<section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>Prioritizing accessibility can reduce the long-term development costs of digital content. It can instantly enhance profits and brand image while improving staff morale. </p>
+								<p>In short, it offers <strong><u>both practical and intangible benefits</u></strong>.</p>
+								<p>Good accessibility practices force <strong><u>good design, clean development, and prioritization of goals</u></strong> in a application.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>By Prioritizing accessibility today, we can reduce long-term costs related to design, development, and legal issues</p>
+							<p>It can enhance profits and brand image while improving staff morale. It offers both practical and intangible benefits.</p>
+							<p>Good accessibility practices force <strong><u>good design, clean development, and prioritization of goals</u></strong> in a application, which are all positives for a company</p>
+						</aside>
+					</section>
+
+          <section>
+						<div class="height-with-header flexbox column align-horizontal padded small font-size-large">
+							<div>
+								<h2 class="align-left">How do we do this?</h2>
+                <ul>
+                  <li>Action</li>
+                  <li>Automation</li>
+                  <li>Advocacy</li>
+                </ul>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>So how are we going to so this?</p>
+              <p>Through Action, Automation, and Advocacy</p>
+						</aside>
+					</section>
+					
+          <section>
+						<div class="height-with-header flexbox column align-horizontal padded small font-size-large">
+							<div>
+								<h2 class="align-left">Action</h2>
+                <ul>
+                  <li>Start today.</li>
+                  <li>Use the ABC's - Always be changing.</li>
+                  <li>Embrace "Practice makes Progress".</li>
+                  <li>Grow our team of accessibility experts.</li>
+                </ul>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>Our action is we are going to start today.</p>
+              <p>We must make a commitment that we will not wait, but begin today, making changes in our company, to be more accessible to everyone. This includes our customers and employees.</p>
+              <p>Be open and willing to change. Changing course in a company the size of our is difficult, but not impossible. It jst requires help form everyone. Small incremental changes add up to big impacts when looking at a 10 year road map.</p>
+              <p>Incorporate the idea that Practice makes Progress into our daily workflow. Adopt an accessibility mindset, to think of all types of customers and engagements, where it becomes part of your mental checklist.</p>
+              <p>Grow our team of experts. Having a single person on hand to manage the accessibility efforts of the entire organization is untenable. We need to expand our accessibility team across all lanes for full coverage.</p>
+						</aside>
+					</section>
+          
+          <section>
+						<div class="height-with-header flexbox column align-horizontal padded small font-size-large">
+							<div>
+								<h2 class="align-left">Automation</h2>
+                <ul>
+                  <li>Insert checks in our research, design, development, and CI/CD pipeline.</li>
+                  <li>Add checks for our distributed materials and assets.</li>
+                </ul>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>Through Automation</p>
+              <p>Insert accessibility checks in our research, design, development, and continuous deployment pipeline. This means bringing on packages or third-party vendors to automatically check for accessibility issues in Unit Testing or when deploying any site or application.</p>
+              <p>Audit all customer touchpoints to determine where we can add system checks for accessibility compliance, such as Digital Asset Management checks. Any automation we can enact when uploading imagery, such as adding alternate text, or prompting for the need for alt text, or scanning pdf's to assure compliance will help us mitigate risk and insure compliance with very little manual effort in the long term.</p>
+						</aside>
+					</section>
+          
+          <section>
+						<div class="height-with-header flexbox column align-horizontal padded small font-size-large">
+							<div>
+								<h2 class="align-left">Advocacy</h2>
+                <ul>
+                  <li>Join the Accessibility Action Team (AAT)</li>
+                  <li>Create a Community of Practice.</li>
+                  <li>Create and distribute a knowledge base.</li>
+                </ul>
+							</div>
+						</div>
+						<aside class="notes">
+              <p>And Through Advocacy</p>
+              <p>I am creating the Accessibility Action Team, which will consist of members from across the entire OneMain organization. I am asking for researchers, developers, designers, directors, marketing experts, lawyers, executives, anyone to become an ambassador for your department, lane, area of focus, whatever your role, to make sure everything created and distributed in your area is in compliance and has undergone the proper consideration.</p>
+              <p>Create a Community of Practice to open the floor for conversation and discuss short and long term goals.</p>
+              <p>Begin distributing internal and external materials on Accessibility News in the organization and across the globe.</p>
+						</aside>
+					</section>
+          
+          <section>
+						<div class="height-with-header flexbox column align-horizontal padded small font-size-large">
+							<div>
+                <h2 class="align-left">Protracing our steps</h2>
+                <p>Knowing where we need to be in the future allows us to make informed decisions on our actions today.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>The Accessibility Initiative Roadmap will outline benchmarks needed in 10 years, 3 years, and 1 year, giving us a reference for what we need to do today, tomorrow, and in one year's time.</p>
+						</aside>
+					</section>
+					
+          <section>
+            <video id="background-video" autoplay loop muted>
+              <source src="images/hero.mp4" type="video/mp4">
+              </video>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large" style="position: absolute; z-index: 1; top: 0; align-items: flex-end; padding: 0;">
+							<div style="background: #111; padding: 0 4rem; opacity: 0.8;">
+								<p>I need YOU!</p>
+                <p>If you would like to be a part of the Accessibility Action Team, send an email to carey.estes@omf.com to get signed up.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>So I call upon everyone in this meeting for help.</p>
+              <p>Become part of the Accessibility Action Team, an ambassador for accessibility in your work discipline, and let's be a change for good. A voice for the voiceless. A champion to the often marginalized. We could be heroes....everyday.</p>
+              <p>If you are interested in joining, email me! I look forward to hearing from you!</p>
+						</aside>
+					</section>
+					
+          <section>
+						<div class="height-with-header flexbox align-vertical padded small font-size-large">
+							<div>
+								<p>Thank you.</p>
+							</div>
+						</div>
+						<aside class="notes">
+							<p>Thank you for sticking with me through the whole thing. I know it was a lot of info. The floor is open for anyone with questions.</p>
+						</aside>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<p>Helpful Links:</p>
+								<ul>
+									<li><a target="_blank" href="https://www.boia.org/blog/how-to-introduce-people-to-digital-accessibility-7-tips">Introducing people to accessibility</a></li>
+									<li><a target="_blank" href="https://www.w3.org/TR/WCAG21/">Web Content Accessibility Guidelines (WCAG) 2.1</a></li>
+									<li><a target="_blank" href="https://www.boia.org/wcag-2.1-a/aa-principles-and-checkpoints">WCAG 2.1 Principles and Checkpoints</a></li>
+									<li><a target="_blank" href="https://www.boia.org/blog/web-design-and-accessibility-basics-every-new-designer-should-know">Web Design and Accessibility: Basics every new designer should know</a></li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<p>Helpful Links:</p>
+								<ul>
+									<li><a target="_blank" href="https://www.boia.org/ultimate-guide-to-web-accessibility">Ultimate Guide to Web Accessibility</a></li>
+									<li><a target="_blank" href="https://www.boia.org/definitive-mobile-accessibility-checklist">Mobile Accessibility Checklist</a></li>
+									<li><a target="_blank" href="https://www.boia.org/blog/common-web-accessibility-myths">Accessibility Misconceptions</a></li>
+									<li><a target="_blank" href="https://www.boia.org/blog/companies-can-help-protect-themselves-from-website-accessibility-lawsuits-with-a-letter-of-reasonable-accessibility-from-boia">Letter of Accessibility from BoIA</a></li>
+								</ul>
+							</div>
+						</div>
+					</section>
+					<section>
+						<div class="height-with-header flexbox padded small font-size-large">
+							<div>
+								<p>Helpful Links:</p>
+								<ul>
+									<li><a target="_blank" href="https://www.boia.org/blog/what-is-a-web-accessibility-policy-5-factors-to-consider">Writing a web accessibility policy</a></li>
+									<li><a target="_blank" href="https://www.boia.org/blog/five-ways-to-improve-your-seo-with-web-accessibility">SEO Benefits with Accessibility</a></li>
+									<li><a target="_blank" href="https://www.boia.org/blog/digital-accessibility-is-an-investment-not-a-cost">Digital Accessibility Is an Investment, Not a Cost</a></li>
+									<li><a target="_blank" href="https://www.boia.org/blog/digital-accessibility-is-an-investment-not-a-cost">ADA Website Lawsuits Rise Under Biden Administration</a></li>
+								</ul>
+							</div>
+						</div>
+					</section>
+				</section>
+			</div>
+		</div>
+
+		<script src="dist/reveal.js"></script>
+		<script src="plugin/notes/notes.js"></script>
+		<script src="plugin/markdown/markdown.js"></script>
+		<script src="plugin/highlight/highlight.js"></script>
+		<script>
+			Reveal.initialize({
+				hash: true,
+				center: false,
+				margin: 0,
+				minScale: 0,
+				disableLayout: true,
+				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
+			});
+		</script>
+	</body>
+</html>

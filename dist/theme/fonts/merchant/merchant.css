@@ -1,0 +1,69 @@
+@font-face {
+    font-family: 'Merchant';
+    src: url('./Merchant-Regular.eot');
+    src: url('./Merchant-Regular.eot?#iefix') format('embedded-opentype'),
+         url('./Merchant-Regular.woff') format('woff'),
+         url('./Merchant-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Merchant';
+    src: url('./Merchant-Italic.eot');
+    src: url('./Merchant-Italic.eot?#iefix') format('embedded-opentype'),
+         url('./Merchant-Italic.woff') format('woff'),
+         url('./Merchant-Italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Merchant';
+    src: url('./Merchant-Light.eot');
+    src: url('./Merchant-Light.eot?#iefix') format('embedded-opentype'),
+         url('./Merchant-Light.woff') format('woff'),
+         url('./Merchant-Light.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Merchant';
+    src: url('./Merchant-Medium.eot');
+    src: url('./Merchant-Medium.eot?#iefix') format('embedded-opentype'),
+         url('./Merchant-Medium.woff') format('woff'),
+         url('./Merchant-Medium.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Merchant';
+    src: url('./Merchant-MediumItalic.eot');
+    src: url('./Merchant-MediumItalic.eot?#iefix') format('embedded-opentype'),
+         url('./Merchant-MediumItalic.woff') format('woff'),
+         url('./Merchant-MediumItalic.ttf') format('truetype');
+    font-weight: 600;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Merchant';
+    src: url('./Merchant-Bold.eot');
+    src: url('./Merchant-Bold.eot?#iefix') format('embedded-opentype'),
+         url('./Merchant-Bold.woff') format('woff'),
+         url('./Merchant-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Merchant';
+    src: url('./Merchant-BoldItalic.eot');
+    src: url('./Merchant-BoldItalic.eot?#iefix') format('embedded-opentype'),
+         url('./Merchant-BoldItalic.woff') format('woff'),
+         url('./Merchant-BoldItalic.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+}
